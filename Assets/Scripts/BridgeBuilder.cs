@@ -3,7 +3,9 @@ using UnityEngine.InputSystem;
 
 public class BridgeBuilder : MonoBehaviour
 {
+    [Header("Bridge")]
     public GameObject bridgeToBuild;
+
     public GameObject bridgeBlocker;
 
     [Header("Required Resource")]
@@ -11,7 +13,37 @@ public class BridgeBuilder : MonoBehaviour
 
     public int requiredAmount = 1;
 
+    [Header("Save")]
+    public string bridgeID;
+
     private bool playerNearby;
+
+    private void Start()
+    {
+        if (BridgeSaveSystem.Instance == null)
+            return;
+
+        if (BridgeSaveSystem.Instance
+            .IsBridgeBuilt(bridgeID))
+        {
+            RestoreBridge();
+        }
+    }
+
+    public void RestoreBridge()
+    {
+        if (bridgeToBuild != null)
+        {
+            bridgeToBuild.SetActive(true);
+        }
+
+        if (bridgeBlocker != null)
+        {
+            bridgeBlocker.SetActive(false);
+        }
+
+        Destroy(gameObject);
+    }
 
     private void Update()
     {
@@ -96,10 +128,18 @@ public class BridgeBuilder : MonoBehaviour
             bridgeBlocker.SetActive(false);
         }
 
+        if (BridgeSaveSystem.Instance != null)
+        {
+            BridgeSaveSystem.Instance
+                .RegisterBridge(
+                    bridgeID);
+        }
+
         Destroy(gameObject);
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerEnter2D(
+        Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
@@ -107,7 +147,8 @@ public class BridgeBuilder : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit2D(Collider2D other)
+    private void OnTriggerExit2D(
+        Collider2D other)
     {
         if (other.CompareTag("Player"))
         {

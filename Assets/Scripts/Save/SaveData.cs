@@ -11,7 +11,21 @@ public class SaveData
 
     public int petalsCollected;
 
+    public bool flowerSpawned;
+
+    public List<string> builtBridges =
+        new List<string>();
+
+    public List<string> destroyedObjects =
+        new List<string>();
+
+    public List<ChestSaveData> chests =
+        new List<ChestSaveData>();
+    
     public List<InventorySlotData> inventory =
+        new List<InventorySlotData>();
+
+    public List<InventorySlotData> toolbar =
         new List<InventorySlotData>();
 }
 

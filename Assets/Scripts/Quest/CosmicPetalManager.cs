@@ -93,4 +93,19 @@ public class CosmicPetalManager : MonoBehaviour
 
         petalsUI.alpha = 0f;
     }
+
+    public void RefreshUI()
+    {
+        UpdateText();
+
+        if (petalsCollected >= petalsRequired)
+        {
+            flowerSpawned = true;
+
+            if (cosmicFlower != null)
+            {
+                cosmicFlower.SetActive(true);
+            }
+        }
+    }
 }

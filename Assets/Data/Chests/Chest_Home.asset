@@ -12,5 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dc23ceb3342138f49a3769e438ecf4ed, type: 3}
   m_Name: Chest_Home
   m_EditorClassIdentifier: Assembly-CSharp::ChestData
-  items: []
-  amounts: 
+  items:
+  - {fileID: 11400000, guid: c07c38e0e7792d649a61f742661f2b7d, type: 2}
+  - {fileID: 11400000, guid: a64ceb7987244a44d9abee76a4285e36, type: 2}
+  amounts: 0100000001000000

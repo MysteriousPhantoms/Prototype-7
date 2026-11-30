@@ -8,7 +8,7 @@ public class PlayerSpawnManager : MonoBehaviour
             return;
 
         if (string.IsNullOrEmpty(
-            SceneTransitionManager.Instance.spawnPointID))
+                SceneTransitionManager.Instance.spawnPointID))
             return;
 
         GameObject player =
@@ -18,7 +18,8 @@ public class PlayerSpawnManager : MonoBehaviour
             return;
 
         SpawnPoint[] points =
-            FindObjectsOfType<SpawnPoint>();
+            FindObjectsByType<SpawnPoint>(
+                FindObjectsSortMode.None);
 
         foreach (SpawnPoint point in points)
         {

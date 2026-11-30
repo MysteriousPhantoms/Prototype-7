@@ -36,7 +36,7 @@ public class PauseMenuManager : MonoBehaviour
         if (paused)
         {
             InventoryUIManager inventory =
-                FindObjectOfType<InventoryUIManager>();
+                FindFirstObjectByType<InventoryUIManager>();
 
             if (inventory != null &&
                 inventory.inventoryUI != null)

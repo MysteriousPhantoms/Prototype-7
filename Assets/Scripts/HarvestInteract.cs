@@ -40,10 +40,13 @@ public class HarvestInteract : MonoBehaviour
         {
             if (Keyboard.current.eKey.wasPressedThisFrame)
             {
-                UpgradeRequiredUI.Instance
-                    .ShowMessage(
-                        requiredTier +
-                        " Tool Required!");
+                if (UpgradeRequiredUI.Instance != null)
+                {
+                    UpgradeRequiredUI.Instance
+                        .ShowMessage(
+                            requiredTier +
+                            " Tool Required!");
+                }
             }
 
             currentBreakTime = 0f;
@@ -99,6 +102,24 @@ public class HarvestInteract : MonoBehaviour
                     dropPrefab,
                     transform.position,
                     Quaternion.identity);
+            }
+
+            SaveableResource saveable =
+                GetComponent<SaveableResource>();
+
+            if (saveable != null)
+            {
+                Debug.Log(
+                    "Registering Destroyed Object: " +
+                    saveable.objectID);
+
+                saveable.RegisterDestroyed();
+            }
+            else
+            {
+                Debug.Log(
+                    "No SaveableResource Found On: " +
+                    gameObject.name);
             }
 
             Collider2D col =

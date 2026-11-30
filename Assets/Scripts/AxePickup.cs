@@ -13,7 +13,10 @@ public class AxePickup : MonoBehaviour
             Keyboard.current.eKey.wasPressedThisFrame)
         {
             InventoryManager inventory =
-                FindObjectOfType<InventoryManager>();
+                FindFirstObjectByType<InventoryManager>();
+
+            if (inventory == null)
+                return;
 
             inventory.AddItem(axeItem);
 
