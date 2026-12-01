@@ -3711,7 +3711,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ecf19a5034561d84398c4adb18b4ed7a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  musicSource: {fileID: 0}
+  musicSource: {fileID: 719976263}
   volumeSlider: {fileID: 1154712412}
   muteToggle: {fileID: 407698824}
   volumePercentText: {fileID: 2000592235}

@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::UpgradeRecipe
   toolInput: {fileID: 11400000, guid: a64ceb7987244a44d9abee76a4285e36, type: 2}
   resourceInput: {fileID: 11400000, guid: a2be557c6cd928343b9a9ede29de1231, type: 2}
-  resourceCost: 5
+  resourceCost: 2
   resultItem: {fileID: 11400000, guid: c23f423aaf0f3fc49a671d02be11bf2f, type: 2}
