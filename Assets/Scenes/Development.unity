@@ -132,6 +132,7 @@ GameObject:
   - component: {fileID: 1595766}
   - component: {fileID: 1595765}
   - component: {fileID: 1595764}
+  - component: {fileID: 1595768}
   m_Layer: 7
   m_Name: Cactus (8)
   m_TagString: Untagged
@@ -299,6 +300,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1595768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1595762}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_009
 --- !u!1 &2577733
 GameObject:
   m_ObjectHideFlags: 0
@@ -1447,6 +1461,7 @@ GameObject:
   - component: {fileID: 51166822}
   - component: {fileID: 51166821}
   - component: {fileID: 51166820}
+  - component: {fileID: 51166824}
   m_Layer: 7
   m_Name: PalmTree (3)
   m_TagString: Untagged
@@ -1614,6 +1629,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &51166824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 51166818}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_004
 --- !u!1001 &52621617
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1732,6 +1760,7 @@ GameObject:
   - component: {fileID: 54872409}
   - component: {fileID: 54872408}
   - component: {fileID: 54872407}
+  - component: {fileID: 54872411}
   m_Layer: 7
   m_Name: HardRock (9)
   m_TagString: Untagged
@@ -1899,6 +1928,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &54872411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 54872405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_010
 --- !u!224 &58677210 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -1917,6 +1959,7 @@ GameObject:
   - component: {fileID: 62059380}
   - component: {fileID: 62059379}
   - component: {fileID: 62059378}
+  - component: {fileID: 62059382}
   m_Layer: 7
   m_Name: PalmTree (7)
   m_TagString: Untagged
@@ -2084,6 +2127,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &62059382
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 62059376}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_008
 --- !u!1 &64393236
 GameObject:
   m_ObjectHideFlags: 0
@@ -2097,6 +2153,7 @@ GameObject:
   - component: {fileID: 64393240}
   - component: {fileID: 64393239}
   - component: {fileID: 64393238}
+  - component: {fileID: 64393242}
   m_Layer: 7
   m_Name: ForestTree (20)
   m_TagString: Untagged
@@ -2264,6 +2321,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &64393242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 64393236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_021
 --- !u!1001 &67413658
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2528,6 +2598,7 @@ GameObject:
   - component: {fileID: 75204448}
   - component: {fileID: 75204447}
   - component: {fileID: 75204446}
+  - component: {fileID: 75204450}
   m_Layer: 7
   m_Name: Cactus (5)
   m_TagString: Untagged
@@ -2695,6 +2766,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &75204450
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 75204444}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_006
 --- !u!1 &84127840
 GameObject:
   m_ObjectHideFlags: 0
@@ -2838,6 +2922,7 @@ GameObject:
   - component: {fileID: 107254214}
   - component: {fileID: 107254213}
   - component: {fileID: 107254212}
+  - component: {fileID: 107254216}
   m_Layer: 7
   m_Name: PalmTree (15)
   m_TagString: Untagged
@@ -3005,6 +3090,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &107254216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 107254210}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_016
 --- !u!1 &116848886
 GameObject:
   m_ObjectHideFlags: 0
@@ -3301,6 +3399,7 @@ GameObject:
   - component: {fileID: 125789108}
   - component: {fileID: 125789107}
   - component: {fileID: 125789106}
+  - component: {fileID: 125789110}
   m_Layer: 7
   m_Name: PalmTree (26)
   m_TagString: Untagged
@@ -3468,6 +3567,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &125789110
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 125789104}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_027
 --- !u!1 &127574978
 GameObject:
   m_ObjectHideFlags: 0
@@ -3481,6 +3593,7 @@ GameObject:
   - component: {fileID: 127574982}
   - component: {fileID: 127574981}
   - component: {fileID: 127574980}
+  - component: {fileID: 127574984}
   m_Layer: 7
   m_Name: DarkRock
   m_TagString: Untagged
@@ -3648,6 +3761,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &127574984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 127574978}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_001
 --- !u!1 &133684144
 GameObject:
   m_ObjectHideFlags: 0
@@ -4101,6 +4227,7 @@ GameObject:
   - component: {fileID: 142443442}
   - component: {fileID: 142443441}
   - component: {fileID: 142443440}
+  - component: {fileID: 142443444}
   m_Layer: 7
   m_Name: SandRock (11)
   m_TagString: Untagged
@@ -4268,6 +4395,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &142443444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142443438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_012
 --- !u!224 &149544871 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -4480,6 +4620,7 @@ GameObject:
   - component: {fileID: 164569141}
   - component: {fileID: 164569140}
   - component: {fileID: 164569139}
+  - component: {fileID: 164569143}
   m_Layer: 7
   m_Name: Cactus (9)
   m_TagString: Untagged
@@ -4647,6 +4788,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &164569143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 164569137}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_010
 --- !u!1 &168652331
 GameObject:
   m_ObjectHideFlags: 0
@@ -4908,6 +5062,7 @@ GameObject:
   - component: {fileID: 187273018}
   - component: {fileID: 187273017}
   - component: {fileID: 187273016}
+  - component: {fileID: 187273020}
   m_Layer: 7
   m_Name: Cactus (27)
   m_TagString: Untagged
@@ -5075,6 +5230,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &187273020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 187273014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_028
 --- !u!1 &189808238
 GameObject:
   m_ObjectHideFlags: 0
@@ -5120,6 +5288,7 @@ GameObject:
   - component: {fileID: 189849133}
   - component: {fileID: 189849132}
   - component: {fileID: 189849131}
+  - component: {fileID: 189849135}
   m_Layer: 7
   m_Name: PalmTree (35)
   m_TagString: Untagged
@@ -5287,6 +5456,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &189849135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 189849129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_036
 --- !u!1 &192084417
 GameObject:
   m_ObjectHideFlags: 0
@@ -5362,6 +5544,7 @@ GameObject:
   - component: {fileID: 192888642}
   - component: {fileID: 192888641}
   - component: {fileID: 192888640}
+  - component: {fileID: 192888644}
   m_Layer: 7
   m_Name: PalmTree (23)
   m_TagString: Untagged
@@ -5529,6 +5712,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &192888644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 192888638}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_024
 --- !u!224 &201457871 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -5701,6 +5897,7 @@ GameObject:
   - component: {fileID: 210776010}
   - component: {fileID: 210776009}
   - component: {fileID: 210776008}
+  - component: {fileID: 210776012}
   m_Layer: 7
   m_Name: Cactus (23)
   m_TagString: Untagged
@@ -5868,6 +6065,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &210776012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 210776006}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_024
 --- !u!1 &210999027
 GameObject:
   m_ObjectHideFlags: 0
@@ -5881,6 +6091,7 @@ GameObject:
   - component: {fileID: 210999031}
   - component: {fileID: 210999030}
   - component: {fileID: 210999029}
+  - component: {fileID: 210999033}
   m_Layer: 7
   m_Name: HardRock (10)
   m_TagString: Untagged
@@ -6048,6 +6259,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &210999033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 210999027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_011
 --- !u!1 &215060647
 GameObject:
   m_ObjectHideFlags: 0
@@ -6213,6 +6437,7 @@ GameObject:
   - component: {fileID: 219466471}
   - component: {fileID: 219466470}
   - component: {fileID: 219466469}
+  - component: {fileID: 219466473}
   m_Layer: 7
   m_Name: DarkRockFW
   m_TagString: Untagged
@@ -6380,6 +6605,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &219466473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 219466467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_012
 --- !u!1 &224316222
 GameObject:
   m_ObjectHideFlags: 0
@@ -6430,6 +6668,7 @@ GameObject:
   - component: {fileID: 226953231}
   - component: {fileID: 226953230}
   - component: {fileID: 226953229}
+  - component: {fileID: 226953233}
   m_Layer: 7
   m_Name: SandRock (3)
   m_TagString: Untagged
@@ -6597,6 +6836,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &226953233
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 226953227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_004
 --- !u!1001 &234365170
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6715,6 +6967,7 @@ GameObject:
   - component: {fileID: 260737833}
   - component: {fileID: 260737832}
   - component: {fileID: 260737831}
+  - component: {fileID: 260737835}
   m_Layer: 7
   m_Name: PalmTree (10)
   m_TagString: Untagged
@@ -6882,6 +7135,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &260737835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 260737829}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_011
 --- !u!224 &260883486 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -6905,6 +7171,7 @@ GameObject:
   - component: {fileID: 262572804}
   - component: {fileID: 262572803}
   - component: {fileID: 262572802}
+  - component: {fileID: 262572806}
   m_Layer: 7
   m_Name: PalmTree (2)
   m_TagString: Untagged
@@ -7072,6 +7339,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &262572806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 262572800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_003
 --- !u!224 &262887995 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -7322,6 +7602,7 @@ GameObject:
   - component: {fileID: 304413760}
   - component: {fileID: 304413759}
   - component: {fileID: 304413758}
+  - component: {fileID: 304413762}
   m_Layer: 7
   m_Name: Cactus (13)
   m_TagString: Untagged
@@ -7489,6 +7770,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &304413762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 304413756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_014
 --- !u!1 &310937177
 GameObject:
   m_ObjectHideFlags: 0
@@ -7616,6 +7910,7 @@ GameObject:
   - component: {fileID: 317884922}
   - component: {fileID: 317884921}
   - component: {fileID: 317884920}
+  - component: {fileID: 317884924}
   m_Layer: 7
   m_Name: DesertRock (22)
   m_TagString: Untagged
@@ -7783,6 +8078,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &317884924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 317884918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_023
 --- !u!1 &318876627
 GameObject:
   m_ObjectHideFlags: 0
@@ -7796,6 +8104,7 @@ GameObject:
   - component: {fileID: 318876631}
   - component: {fileID: 318876630}
   - component: {fileID: 318876629}
+  - component: {fileID: 318876633}
   m_Layer: 7
   m_Name: DarkRock (3)
   m_TagString: Untagged
@@ -7963,6 +8272,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &318876633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 318876627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_004
 --- !u!1 &319079846
 GameObject:
   m_ObjectHideFlags: 0
@@ -8359,6 +8681,7 @@ GameObject:
   - component: {fileID: 334769893}
   - component: {fileID: 334769892}
   - component: {fileID: 334769891}
+  - component: {fileID: 334769895}
   m_Layer: 7
   m_Name: ForestTree (24)
   m_TagString: Untagged
@@ -8526,6 +8849,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &334769895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 334769889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_025
 --- !u!1 &339133834
 GameObject:
   m_ObjectHideFlags: 0
@@ -8802,6 +9138,7 @@ GameObject:
   - component: {fileID: 371010109}
   - component: {fileID: 371010108}
   - component: {fileID: 371010107}
+  - component: {fileID: 371010111}
   m_Layer: 7
   m_Name: SandRock (13)
   m_TagString: Untagged
@@ -8969,6 +9306,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &371010111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371010105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_014
 --- !u!1 &378281422
 GameObject:
   m_ObjectHideFlags: 0
@@ -8982,6 +9332,7 @@ GameObject:
   - component: {fileID: 378281426}
   - component: {fileID: 378281425}
   - component: {fileID: 378281424}
+  - component: {fileID: 378281428}
   m_Layer: 7
   m_Name: DarkRock (1)
   m_TagString: Untagged
@@ -9149,6 +9500,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &378281428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 378281422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_002
 --- !u!1 &382322510
 GameObject:
   m_ObjectHideFlags: 0
@@ -9500,6 +9864,7 @@ GameObject:
   - component: {fileID: 390016360}
   - component: {fileID: 390016359}
   - component: {fileID: 390016358}
+  - component: {fileID: 390016362}
   m_Layer: 7
   m_Name: HardRock (11)
   m_TagString: Untagged
@@ -9667,6 +10032,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &390016362
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 390016356}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_012
 --- !u!1 &392235233
 GameObject:
   m_ObjectHideFlags: 0
@@ -9755,6 +10133,7 @@ GameObject:
   - component: {fileID: 395919649}
   - component: {fileID: 395919648}
   - component: {fileID: 395919647}
+  - component: {fileID: 395919651}
   m_Layer: 7
   m_Name: Cactus (16)
   m_TagString: Untagged
@@ -9922,6 +10301,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &395919651
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 395919645}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_017
 --- !u!1 &397534871
 GameObject:
   m_ObjectHideFlags: 0
@@ -9935,6 +10327,7 @@ GameObject:
   - component: {fileID: 397534875}
   - component: {fileID: 397534874}
   - component: {fileID: 397534873}
+  - component: {fileID: 397534877}
   m_Layer: 7
   m_Name: PalmTree (4)
   m_TagString: Untagged
@@ -10102,6 +10495,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &397534877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 397534871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_005
 --- !u!1 &400349838
 GameObject:
   m_ObjectHideFlags: 0
@@ -10193,6 +10599,7 @@ GameObject:
   - component: {fileID: 401487780}
   - component: {fileID: 401487779}
   - component: {fileID: 401487778}
+  - component: {fileID: 401487782}
   m_Layer: 7
   m_Name: ForestTree (10)
   m_TagString: Untagged
@@ -10360,6 +10767,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &401487782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 401487776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_011
 --- !u!1 &403370014
 GameObject:
   m_ObjectHideFlags: 0
@@ -10373,6 +10793,7 @@ GameObject:
   - component: {fileID: 403370018}
   - component: {fileID: 403370017}
   - component: {fileID: 403370016}
+  - component: {fileID: 403370020}
   m_Layer: 7
   m_Name: HardRock
   m_TagString: Untagged
@@ -10540,6 +10961,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &403370020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403370014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_001
 --- !u!1 &405404614
 GameObject:
   m_ObjectHideFlags: 0
@@ -10553,6 +10987,7 @@ GameObject:
   - component: {fileID: 405404618}
   - component: {fileID: 405404617}
   - component: {fileID: 405404616}
+  - component: {fileID: 405404620}
   m_Layer: 7
   m_Name: DesertRock (24)
   m_TagString: Untagged
@@ -10720,6 +11155,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &405404620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 405404614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_025
 --- !u!1 &407341224
 GameObject:
   m_ObjectHideFlags: 0
@@ -10876,6 +11324,7 @@ GameObject:
   - component: {fileID: 411798798}
   - component: {fileID: 411798797}
   - component: {fileID: 411798796}
+  - component: {fileID: 411798800}
   m_Layer: 7
   m_Name: ForestTree (28)
   m_TagString: Untagged
@@ -11043,6 +11492,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &411798800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 411798794}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_029
 --- !u!1 &415268606
 GameObject:
   m_ObjectHideFlags: 0
@@ -11056,6 +11518,7 @@ GameObject:
   - component: {fileID: 415268610}
   - component: {fileID: 415268609}
   - component: {fileID: 415268608}
+  - component: {fileID: 415268612}
   m_Layer: 7
   m_Name: HardRock (14)
   m_TagString: Untagged
@@ -11223,6 +11686,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &415268612
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 415268606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_015
 --- !u!1 &423528841
 GameObject:
   m_ObjectHideFlags: 0
@@ -11335,6 +11811,7 @@ GameObject:
   - component: {fileID: 425834060}
   - component: {fileID: 425834059}
   - component: {fileID: 425834058}
+  - component: {fileID: 425834062}
   m_Layer: 7
   m_Name: Cactus (1)
   m_TagString: Untagged
@@ -11502,6 +11979,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &425834062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 425834056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_002
 --- !u!1 &431598678
 GameObject:
   m_ObjectHideFlags: 0
@@ -11515,6 +12005,7 @@ GameObject:
   - component: {fileID: 431598682}
   - component: {fileID: 431598681}
   - component: {fileID: 431598680}
+  - component: {fileID: 431598684}
   m_Layer: 7
   m_Name: DesertRock (11)
   m_TagString: Untagged
@@ -11682,6 +12173,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &431598684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 431598678}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_012
 --- !u!1 &432680164
 GameObject:
   m_ObjectHideFlags: 0
@@ -11889,6 +12393,7 @@ GameObject:
   - component: {fileID: 438051801}
   - component: {fileID: 438051800}
   - component: {fileID: 438051799}
+  - component: {fileID: 438051803}
   m_Layer: 7
   m_Name: Cactus (3)
   m_TagString: Untagged
@@ -12056,6 +12561,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &438051803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 438051797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_004
 --- !u!1 &438625145
 GameObject:
   m_ObjectHideFlags: 0
@@ -12069,6 +12587,7 @@ GameObject:
   - component: {fileID: 438625149}
   - component: {fileID: 438625148}
   - component: {fileID: 438625147}
+  - component: {fileID: 438625151}
   m_Layer: 7
   m_Name: HardRock (12)
   m_TagString: Untagged
@@ -12236,6 +12755,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &438625151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 438625145}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_013
 --- !u!1 &445575101
 GameObject:
   m_ObjectHideFlags: 0
@@ -12602,6 +13134,7 @@ GameObject:
   - component: {fileID: 464703342}
   - component: {fileID: 464703341}
   - component: {fileID: 464703340}
+  - component: {fileID: 464703344}
   m_Layer: 7
   m_Name: DesertRock (3)
   m_TagString: Untagged
@@ -12769,6 +13302,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &464703344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464703338}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_004
 --- !u!224 &464982552 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -13288,8 +13834,9 @@ GameObject:
   - component: {fileID: 490136463}
   - component: {fileID: 490136467}
   - component: {fileID: 490136466}
-  - component: {fileID: 490136465}
   - component: {fileID: 490136464}
+  - component: {fileID: 490136465}
+  - component: {fileID: 490136468}
   m_Layer: 7
   m_Name: ForestTree (6)
   m_TagString: Untagged
@@ -13457,6 +14004,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &490136468
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 490136462}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_007
 --- !u!1 &490673684
 GameObject:
   m_ObjectHideFlags: 0
@@ -13785,6 +14345,7 @@ GameObject:
   - component: {fileID: 494690429}
   - component: {fileID: 494690428}
   - component: {fileID: 494690427}
+  - component: {fileID: 494690431}
   m_Layer: 7
   m_Name: PalmTree (21)
   m_TagString: Untagged
@@ -13952,6 +14513,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &494690431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 494690425}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_022
 --- !u!1001 &497963734
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14070,6 +14644,7 @@ GameObject:
   - component: {fileID: 497990305}
   - component: {fileID: 497990304}
   - component: {fileID: 497990303}
+  - component: {fileID: 497990307}
   m_Layer: 7
   m_Name: DesertRock (20)
   m_TagString: Untagged
@@ -14237,6 +14812,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &497990307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 497990301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_021
 --- !u!1 &501707251
 GameObject:
   m_ObjectHideFlags: 0
@@ -14696,6 +15284,7 @@ GameObject:
   - component: {fileID: 529735601}
   - component: {fileID: 529735600}
   - component: {fileID: 529735599}
+  - component: {fileID: 529735603}
   m_Layer: 7
   m_Name: DesertRock (12)
   m_TagString: Untagged
@@ -14863,6 +15452,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &529735603
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 529735597}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_013
 --- !u!1 &545647381
 GameObject:
   m_ObjectHideFlags: 0
@@ -14876,6 +15478,7 @@ GameObject:
   - component: {fileID: 545647385}
   - component: {fileID: 545647384}
   - component: {fileID: 545647383}
+  - component: {fileID: 545647387}
   m_Layer: 7
   m_Name: CactusFW (2)
   m_TagString: Untagged
@@ -15043,6 +15646,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &545647387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 545647381}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_034
 --- !u!1 &549050716
 GameObject:
   m_ObjectHideFlags: 0
@@ -15056,6 +15672,7 @@ GameObject:
   - component: {fileID: 549050720}
   - component: {fileID: 549050719}
   - component: {fileID: 549050718}
+  - component: {fileID: 549050722}
   m_Layer: 7
   m_Name: PalmTree (20)
   m_TagString: Untagged
@@ -15223,6 +15840,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &549050722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 549050716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_021
 --- !u!1 &561474058
 GameObject:
   m_ObjectHideFlags: 0
@@ -15413,8 +16043,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HarvestInteract
   animator: {fileID: 561474061}
   dropPrefab: {fileID: 8997705771300099511, guid: 22def9fe063b37846a7473c90c17837a, type: 3}
-  requiredTool: 0
-  requiredTier: 0
+  requiredTool: 1
+  requiredTier: 1
   breakTime: 2
   animationInterval: 0.4
 --- !u!1 &563519228
@@ -52885,6 +53515,7 @@ GameObject:
   - component: {fileID: 584162388}
   - component: {fileID: 584162387}
   - component: {fileID: 584162386}
+  - component: {fileID: 584162390}
   m_Layer: 7
   m_Name: DarkRock (2)
   m_TagString: Untagged
@@ -53052,6 +53683,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &584162390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 584162384}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_003
 --- !u!1 &587031810
 GameObject:
   m_ObjectHideFlags: 0
@@ -53400,6 +54044,7 @@ GameObject:
   - component: {fileID: 593732745}
   - component: {fileID: 593732744}
   - component: {fileID: 593732743}
+  - component: {fileID: 593732747}
   m_Layer: 7
   m_Name: DesertRock (2)
   m_TagString: Untagged
@@ -53567,6 +54212,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &593732747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 593732741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_003
 --- !u!1 &594924272
 GameObject:
   m_ObjectHideFlags: 0
@@ -53685,6 +54343,7 @@ GameObject:
   - component: {fileID: 601097973}
   - component: {fileID: 601097972}
   - component: {fileID: 601097971}
+  - component: {fileID: 601097975}
   m_Layer: 7
   m_Name: ForestTree (15)
   m_TagString: Untagged
@@ -53852,6 +54511,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &601097975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 601097969}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_016
 --- !u!1 &607572274
 GameObject:
   m_ObjectHideFlags: 0
@@ -53865,6 +54537,7 @@ GameObject:
   - component: {fileID: 607572278}
   - component: {fileID: 607572277}
   - component: {fileID: 607572276}
+  - component: {fileID: 607572280}
   m_Layer: 7
   m_Name: SandRock (9)
   m_TagString: Untagged
@@ -54032,6 +54705,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &607572280
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607572274}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_010
 --- !u!1 &630856273
 GameObject:
   m_ObjectHideFlags: 0
@@ -55116,6 +55802,7 @@ GameObject:
   - component: {fileID: 669716589}
   - component: {fileID: 669716588}
   - component: {fileID: 669716587}
+  - component: {fileID: 669716591}
   m_Layer: 7
   m_Name: Cactus (21)
   m_TagString: Untagged
@@ -55283,6 +55970,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &669716591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 669716585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_022
 --- !u!224 &672911410 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -55301,6 +56001,7 @@ GameObject:
   - component: {fileID: 682539090}
   - component: {fileID: 682539089}
   - component: {fileID: 682539088}
+  - component: {fileID: 682539092}
   m_Layer: 7
   m_Name: PalmTree (18)
   m_TagString: Untagged
@@ -55468,6 +56169,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &682539092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682539086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_019
 --- !u!1 &685667141
 GameObject:
   m_ObjectHideFlags: 0
@@ -56026,6 +56740,7 @@ GameObject:
   - component: {fileID: 719322242}
   - component: {fileID: 719322241}
   - component: {fileID: 719322240}
+  - component: {fileID: 719322244}
   m_Layer: 7
   m_Name: DesertRock (13)
   m_TagString: Untagged
@@ -56193,6 +56908,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &719322244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 719322238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_014
 --- !u!1 &721853993
 GameObject:
   m_ObjectHideFlags: 0
@@ -56206,6 +56934,7 @@ GameObject:
   - component: {fileID: 721853997}
   - component: {fileID: 721853996}
   - component: {fileID: 721853995}
+  - component: {fileID: 721853999}
   m_Layer: 7
   m_Name: DesertRock (10)
   m_TagString: Untagged
@@ -56373,6 +57102,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &721853999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 721853993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_011
 --- !u!1 &722865898
 GameObject:
   m_ObjectHideFlags: 0
@@ -56525,6 +57267,7 @@ GameObject:
   - component: {fileID: 723816359}
   - component: {fileID: 723816358}
   - component: {fileID: 723816357}
+  - component: {fileID: 723816361}
   m_Layer: 7
   m_Name: HardRock (13)
   m_TagString: Untagged
@@ -56692,6 +57435,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &723816361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 723816355}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_014
 --- !u!1 &726026296
 GameObject:
   m_ObjectHideFlags: 0
@@ -56788,6 +57544,7 @@ GameObject:
   - component: {fileID: 730974246}
   - component: {fileID: 730974245}
   - component: {fileID: 730974244}
+  - component: {fileID: 730974248}
   m_Layer: 7
   m_Name: SandRock (2)
   m_TagString: Untagged
@@ -56955,6 +57712,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &730974248
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 730974242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_003
 --- !u!1 &738346336
 GameObject:
   m_ObjectHideFlags: 0
@@ -57362,6 +58132,7 @@ GameObject:
   - component: {fileID: 760765813}
   - component: {fileID: 760765812}
   - component: {fileID: 760765811}
+  - component: {fileID: 760765815}
   m_Layer: 7
   m_Name: SandRock (12)
   m_TagString: Untagged
@@ -57529,6 +58300,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &760765815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760765809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_013
 --- !u!1 &763983190
 GameObject:
   m_ObjectHideFlags: 0
@@ -57542,6 +58326,7 @@ GameObject:
   - component: {fileID: 763983194}
   - component: {fileID: 763983193}
   - component: {fileID: 763983192}
+  - component: {fileID: 763983196}
   m_Layer: 7
   m_Name: DesertRock (7)
   m_TagString: Untagged
@@ -57709,6 +58494,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &763983196
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 763983190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_008
 --- !u!1 &776326311
 GameObject:
   m_ObjectHideFlags: 0
@@ -57759,6 +58557,7 @@ GameObject:
   - component: {fileID: 780448016}
   - component: {fileID: 780448015}
   - component: {fileID: 780448014}
+  - component: {fileID: 780448018}
   m_Layer: 7
   m_Name: Cactus
   m_TagString: Untagged
@@ -57926,6 +58725,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &780448018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 780448012}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_001
 --- !u!1 &788022441
 GameObject:
   m_ObjectHideFlags: 0
@@ -57939,6 +58751,7 @@ GameObject:
   - component: {fileID: 788022445}
   - component: {fileID: 788022444}
   - component: {fileID: 788022443}
+  - component: {fileID: 788022447}
   m_Layer: 7
   m_Name: ForestTree (13)
   m_TagString: Untagged
@@ -58106,6 +58919,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &788022447
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 788022441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_014
 --- !u!1 &795748656
 GameObject:
   m_ObjectHideFlags: 0
@@ -58119,6 +58945,7 @@ GameObject:
   - component: {fileID: 795748660}
   - component: {fileID: 795748659}
   - component: {fileID: 795748658}
+  - component: {fileID: 795748662}
   m_Layer: 7
   m_Name: SandRock (7)
   m_TagString: Untagged
@@ -58286,6 +59113,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &795748662
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795748656}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_008
 --- !u!1 &835981852
 GameObject:
   m_ObjectHideFlags: 0
@@ -58299,6 +59139,7 @@ GameObject:
   - component: {fileID: 835981856}
   - component: {fileID: 835981855}
   - component: {fileID: 835981854}
+  - component: {fileID: 835981858}
   m_Layer: 7
   m_Name: DesertRock (5)
   m_TagString: Untagged
@@ -58466,6 +59307,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &835981858
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 835981852}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_006
 --- !u!1 &837231599
 GameObject:
   m_ObjectHideFlags: 0
@@ -58479,6 +59333,7 @@ GameObject:
   - component: {fileID: 837231603}
   - component: {fileID: 837231602}
   - component: {fileID: 837231601}
+  - component: {fileID: 837231605}
   m_Layer: 7
   m_Name: ForestTree (21)
   m_TagString: Untagged
@@ -58646,6 +59501,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &837231605
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 837231599}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_022
 --- !u!1 &839441173
 GameObject:
   m_ObjectHideFlags: 0
@@ -58963,6 +59831,7 @@ GameObject:
   - component: {fileID: 850793995}
   - component: {fileID: 850793994}
   - component: {fileID: 850793993}
+  - component: {fileID: 850793997}
   m_Layer: 7
   m_Name: DesertRock (1)
   m_TagString: Untagged
@@ -59130,6 +59999,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &850793997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 850793991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_002
 --- !u!1 &853623064
 GameObject:
   m_ObjectHideFlags: 0
@@ -59143,6 +60025,7 @@ GameObject:
   - component: {fileID: 853623068}
   - component: {fileID: 853623067}
   - component: {fileID: 853623066}
+  - component: {fileID: 853623070}
   m_Layer: 7
   m_Name: DesertRock (6)
   m_TagString: Untagged
@@ -59310,6 +60193,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &853623070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 853623064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_007
 --- !u!114 &857410580 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3127279816642861707, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -59734,6 +60630,7 @@ GameObject:
   - component: {fileID: 884833962}
   - component: {fileID: 884833961}
   - component: {fileID: 884833960}
+  - component: {fileID: 884833964}
   m_Layer: 7
   m_Name: ForestTree (23)
   m_TagString: Untagged
@@ -59901,6 +60798,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &884833964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 884833958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_024
 --- !u!1 &885771924
 GameObject:
   m_ObjectHideFlags: 0
@@ -60108,6 +61018,7 @@ GameObject:
   - component: {fileID: 906034219}
   - component: {fileID: 906034218}
   - component: {fileID: 906034217}
+  - component: {fileID: 906034221}
   m_Layer: 7
   m_Name: DarkRock (6)
   m_TagString: Untagged
@@ -60275,6 +61186,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &906034221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 906034215}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_007
 --- !u!1 &908625918
 GameObject:
   m_ObjectHideFlags: 0
@@ -60704,6 +61628,7 @@ GameObject:
   - component: {fileID: 927867692}
   - component: {fileID: 927867691}
   - component: {fileID: 927867690}
+  - component: {fileID: 927867694}
   m_Layer: 7
   m_Name: PalmTree (27)
   m_TagString: Untagged
@@ -60871,6 +61796,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &927867694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 927867688}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_028
 --- !u!1 &928648787
 GameObject:
   m_ObjectHideFlags: 0
@@ -61382,6 +62320,7 @@ GameObject:
   - component: {fileID: 936213760}
   - component: {fileID: 936213759}
   - component: {fileID: 936213758}
+  - component: {fileID: 936213762}
   m_Layer: 7
   m_Name: Cactus (7)
   m_TagString: Untagged
@@ -61549,6 +62488,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &936213762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 936213756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_008
 --- !u!1 &936833667
 GameObject:
   m_ObjectHideFlags: 0
@@ -61880,6 +62832,7 @@ GameObject:
   - component: {fileID: 944317974}
   - component: {fileID: 944317973}
   - component: {fileID: 944317972}
+  - component: {fileID: 944317976}
   m_Layer: 7
   m_Name: DesertRock (23)
   m_TagString: Untagged
@@ -62047,6 +63000,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &944317976
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 944317970}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_024
 --- !u!1 &947093796
 GameObject:
   m_ObjectHideFlags: 0
@@ -68160,6 +69126,7 @@ GameObject:
   - component: {fileID: 951204398}
   - component: {fileID: 951204397}
   - component: {fileID: 951204396}
+  - component: {fileID: 951204400}
   m_Layer: 7
   m_Name: PalmTree (16)
   m_TagString: Untagged
@@ -68327,6 +69294,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &951204400
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 951204394}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_017
 --- !u!1 &951966209
 GameObject:
   m_ObjectHideFlags: 0
@@ -68928,6 +69908,7 @@ GameObject:
   - component: {fileID: 972291567}
   - component: {fileID: 972291566}
   - component: {fileID: 972291565}
+  - component: {fileID: 972291569}
   m_Layer: 7
   m_Name: Cactus (18)
   m_TagString: Untagged
@@ -69095,6 +70076,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &972291569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 972291563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_019
 --- !u!1001 &977607593
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -69500,6 +70494,7 @@ GameObject:
   - component: {fileID: 1010902811}
   - component: {fileID: 1010902810}
   - component: {fileID: 1010902809}
+  - component: {fileID: 1010902813}
   m_Layer: 7
   m_Name: DesertRock (16)
   m_TagString: Untagged
@@ -69667,6 +70662,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1010902813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1010902807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_017
 --- !u!1001 &1011331832
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -69866,6 +70874,7 @@ GameObject:
   - component: {fileID: 1018285560}
   - component: {fileID: 1018285559}
   - component: {fileID: 1018285558}
+  - component: {fileID: 1018285562}
   m_Layer: 7
   m_Name: PalmTree (28)
   m_TagString: Untagged
@@ -70033,6 +71042,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1018285562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018285556}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_029
 --- !u!1 &1019215494
 GameObject:
   m_ObjectHideFlags: 0
@@ -70046,6 +71068,7 @@ GameObject:
   - component: {fileID: 1019215498}
   - component: {fileID: 1019215497}
   - component: {fileID: 1019215496}
+  - component: {fileID: 1019215500}
   m_Layer: 7
   m_Name: Cactus (10)
   m_TagString: Untagged
@@ -70213,6 +71236,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1019215500
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1019215494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_011
 --- !u!1 &1027582700
 GameObject:
   m_ObjectHideFlags: 0
@@ -70625,6 +71661,7 @@ GameObject:
   - component: {fileID: 1053252979}
   - component: {fileID: 1053252978}
   - component: {fileID: 1053252977}
+  - component: {fileID: 1053252981}
   m_Layer: 7
   m_Name: HardRock (8)
   m_TagString: Untagged
@@ -70792,6 +71829,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1053252981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1053252975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_009
 --- !u!1 &1055848172
 GameObject:
   m_ObjectHideFlags: 0
@@ -71230,6 +72280,7 @@ GameObject:
   - component: {fileID: 1078539056}
   - component: {fileID: 1078539055}
   - component: {fileID: 1078539054}
+  - component: {fileID: 1078539058}
   m_Layer: 7
   m_Name: HardRock (6)
   m_TagString: Untagged
@@ -71397,6 +72448,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1078539058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1078539052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_007
 --- !u!224 &1088354302 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -71698,6 +72762,7 @@ GameObject:
   - component: {fileID: 1098422368}
   - component: {fileID: 1098422367}
   - component: {fileID: 1098422366}
+  - component: {fileID: 1098422370}
   m_Layer: 7
   m_Name: Cactus (2)
   m_TagString: Untagged
@@ -71865,6 +72930,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1098422370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1098422364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_003
 --- !u!1 &1113423874
 GameObject:
   m_ObjectHideFlags: 0
@@ -71878,6 +72956,7 @@ GameObject:
   - component: {fileID: 1113423878}
   - component: {fileID: 1113423877}
   - component: {fileID: 1113423876}
+  - component: {fileID: 1113423880}
   m_Layer: 7
   m_Name: CactusFW (1)
   m_TagString: Untagged
@@ -72045,6 +73124,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1113423880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1113423874}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_033
 --- !u!114 &1114743664 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3127279816642861707, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -72680,6 +73772,7 @@ GameObject:
   - component: {fileID: 1141908749}
   - component: {fileID: 1141908748}
   - component: {fileID: 1141908747}
+  - component: {fileID: 1141908751}
   m_Layer: 7
   m_Name: ForestTree (17)
   m_TagString: Untagged
@@ -72847,6 +73940,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1141908751
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1141908745}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_018
 --- !u!1 &1146497814
 GameObject:
   m_ObjectHideFlags: 0
@@ -72860,6 +73966,7 @@ GameObject:
   - component: {fileID: 1146497818}
   - component: {fileID: 1146497817}
   - component: {fileID: 1146497816}
+  - component: {fileID: 1146497820}
   m_Layer: 7
   m_Name: SandRock
   m_TagString: Untagged
@@ -73027,6 +74134,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1146497820
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1146497814}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_001
 --- !u!224 &1151902162 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -73117,6 +74237,7 @@ GameObject:
   - component: {fileID: 1158334432}
   - component: {fileID: 1158334431}
   - component: {fileID: 1158334430}
+  - component: {fileID: 1158334434}
   m_Layer: 7
   m_Name: Cactus (29)
   m_TagString: Untagged
@@ -73284,6 +74405,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1158334434
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1158334428}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_030
 --- !u!1001 &1158848724
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -73402,6 +74536,7 @@ GameObject:
   - component: {fileID: 1160044744}
   - component: {fileID: 1160044743}
   - component: {fileID: 1160044742}
+  - component: {fileID: 1160044746}
   m_Layer: 7
   m_Name: Cactus (22)
   m_TagString: Untagged
@@ -73569,6 +74704,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1160044746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160044740}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_023
 --- !u!1 &1168903915
 GameObject:
   m_ObjectHideFlags: 0
@@ -74320,6 +75468,7 @@ GameObject:
   - component: {fileID: 1174683126}
   - component: {fileID: 1174683125}
   - component: {fileID: 1174683124}
+  - component: {fileID: 1174683128}
   m_Layer: 7
   m_Name: DarkRock (9)
   m_TagString: Untagged
@@ -74487,6 +75636,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1174683128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1174683122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_010
 --- !u!1 &1181010660
 GameObject:
   m_ObjectHideFlags: 0
@@ -74500,6 +75662,7 @@ GameObject:
   - component: {fileID: 1181010664}
   - component: {fileID: 1181010663}
   - component: {fileID: 1181010662}
+  - component: {fileID: 1181010666}
   m_Layer: 7
   m_Name: Cactus (17)
   m_TagString: Untagged
@@ -74667,6 +75830,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1181010666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1181010660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_018
 --- !u!1 &1182079814
 GameObject:
   m_ObjectHideFlags: 0
@@ -74787,6 +75963,7 @@ GameObject:
   - component: {fileID: 1186512875}
   - component: {fileID: 1186512874}
   - component: {fileID: 1186512873}
+  - component: {fileID: 1186512877}
   m_Layer: 7
   m_Name: ForestTree (8)
   m_TagString: Untagged
@@ -74954,6 +76131,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1186512877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1186512871}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_009
 --- !u!1 &1189776744
 GameObject:
   m_ObjectHideFlags: 0
@@ -74967,6 +76157,7 @@ GameObject:
   - component: {fileID: 1189776748}
   - component: {fileID: 1189776747}
   - component: {fileID: 1189776746}
+  - component: {fileID: 1189776750}
   m_Layer: 7
   m_Name: Cactus (4)
   m_TagString: Untagged
@@ -75134,6 +76325,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1189776750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1189776744}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_005
 --- !u!1 &1192159060
 GameObject:
   m_ObjectHideFlags: 0
@@ -75147,6 +76351,7 @@ GameObject:
   - component: {fileID: 1192159064}
   - component: {fileID: 1192159063}
   - component: {fileID: 1192159062}
+  - component: {fileID: 1192159066}
   m_Layer: 7
   m_Name: Cactus (28)
   m_TagString: Untagged
@@ -75314,6 +76519,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1192159066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1192159060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_029
 --- !u!1 &1192298097
 GameObject:
   m_ObjectHideFlags: 0
@@ -76343,6 +77561,7 @@ GameObject:
   - component: {fileID: 1242472405}
   - component: {fileID: 1242472404}
   - component: {fileID: 1242472403}
+  - component: {fileID: 1242472407}
   m_Layer: 7
   m_Name: DesertRock (21)
   m_TagString: Untagged
@@ -76510,6 +77729,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1242472407
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1242472401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_022
 --- !u!1 &1247125946
 GameObject:
   m_ObjectHideFlags: 0
@@ -76523,6 +77755,7 @@ GameObject:
   - component: {fileID: 1247125950}
   - component: {fileID: 1247125949}
   - component: {fileID: 1247125948}
+  - component: {fileID: 1247125952}
   m_Layer: 7
   m_Name: PalmTree (5)
   m_TagString: Untagged
@@ -76690,6 +77923,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1247125952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1247125946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_006
 --- !u!1 &1250066087
 GameObject:
   m_ObjectHideFlags: 0
@@ -77099,6 +78345,7 @@ GameObject:
   - component: {fileID: 1267161539}
   - component: {fileID: 1267161538}
   - component: {fileID: 1267161537}
+  - component: {fileID: 1267161541}
   m_Layer: 7
   m_Name: Cactus (24)
   m_TagString: Untagged
@@ -77266,6 +78513,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1267161541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1267161535}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_025
 --- !u!1 &1267847419
 GameObject:
   m_ObjectHideFlags: 0
@@ -77279,6 +78539,7 @@ GameObject:
   - component: {fileID: 1267847423}
   - component: {fileID: 1267847422}
   - component: {fileID: 1267847421}
+  - component: {fileID: 1267847425}
   m_Layer: 7
   m_Name: HardRock (1)
   m_TagString: Untagged
@@ -77446,6 +78707,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1267847425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1267847419}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_002
 --- !u!1001 &1271533213
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -77564,6 +78838,7 @@ GameObject:
   - component: {fileID: 1273672468}
   - component: {fileID: 1273672467}
   - component: {fileID: 1273672466}
+  - component: {fileID: 1273672470}
   m_Layer: 7
   m_Name: SandRock (8)
   m_TagString: Untagged
@@ -77731,6 +79006,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1273672470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1273672464}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_009
 --- !u!1 &1281396529
 GameObject:
   m_ObjectHideFlags: 0
@@ -77744,6 +79032,7 @@ GameObject:
   - component: {fileID: 1281396533}
   - component: {fileID: 1281396532}
   - component: {fileID: 1281396531}
+  - component: {fileID: 1281396535}
   m_Layer: 7
   m_Name: ForestTree (18)
   m_TagString: Untagged
@@ -77911,6 +79200,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1281396535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281396529}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_019
 --- !u!1001 &1284850729
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -78162,6 +79464,7 @@ GameObject:
   - component: {fileID: 1293075584}
   - component: {fileID: 1293075583}
   - component: {fileID: 1293075582}
+  - component: {fileID: 1293075586}
   m_Layer: 7
   m_Name: SandRock (5)
   m_TagString: Untagged
@@ -78329,6 +79632,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1293075586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1293075580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_006
 --- !u!1001 &1294707011
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -78549,6 +79865,7 @@ GameObject:
   - component: {fileID: 1307443916}
   - component: {fileID: 1307443915}
   - component: {fileID: 1307443914}
+  - component: {fileID: 1307443918}
   m_Layer: 7
   m_Name: PalmTree (24)
   m_TagString: Untagged
@@ -78716,6 +80033,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1307443918
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1307443912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_025
 --- !u!1001 &1309450839
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -79116,6 +80446,7 @@ GameObject:
   - component: {fileID: 1322291536}
   - component: {fileID: 1322291535}
   - component: {fileID: 1322291534}
+  - component: {fileID: 1322291538}
   m_Layer: 7
   m_Name: ForestTree (26)
   m_TagString: Untagged
@@ -79283,6 +80614,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1322291538
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1322291532}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_027
 --- !u!1 &1332270796
 GameObject:
   m_ObjectHideFlags: 0
@@ -79296,6 +80640,7 @@ GameObject:
   - component: {fileID: 1332270800}
   - component: {fileID: 1332270799}
   - component: {fileID: 1332270798}
+  - component: {fileID: 1332270802}
   m_Layer: 7
   m_Name: Cactus (12)
   m_TagString: Untagged
@@ -79463,6 +80808,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1332270802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1332270796}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_013
 --- !u!1001 &1342115509
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -79837,6 +81195,7 @@ GameObject:
   - component: {fileID: 1350374370}
   - component: {fileID: 1350374369}
   - component: {fileID: 1350374368}
+  - component: {fileID: 1350374372}
   m_Layer: 7
   m_Name: HardRock (7)
   m_TagString: Untagged
@@ -80004,6 +81363,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1350374372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1350374366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_008
 --- !u!1 &1352772585
 GameObject:
   m_ObjectHideFlags: 0
@@ -80495,6 +81867,7 @@ GameObject:
   - component: {fileID: 1359789244}
   - component: {fileID: 1359789243}
   - component: {fileID: 1359789242}
+  - component: {fileID: 1359789246}
   m_Layer: 7
   m_Name: DarkRock (5)
   m_TagString: Untagged
@@ -80662,6 +82035,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1359789246
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1359789240}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_006
 --- !u!1 &1375851833
 GameObject:
   m_ObjectHideFlags: 0
@@ -80681,7 +82067,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1375851834
 Transform:
   m_ObjectHideFlags: 0
@@ -80841,6 +82227,7 @@ GameObject:
   - component: {fileID: 1380816062}
   - component: {fileID: 1380816061}
   - component: {fileID: 1380816060}
+  - component: {fileID: 1380816064}
   m_Layer: 7
   m_Name: PalmTree (19)
   m_TagString: Untagged
@@ -81008,6 +82395,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1380816064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1380816058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_020
 --- !u!1001 &1386851003
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -81126,6 +82526,7 @@ GameObject:
   - component: {fileID: 1388528241}
   - component: {fileID: 1388528240}
   - component: {fileID: 1388528239}
+  - component: {fileID: 1388528243}
   m_Layer: 7
   m_Name: CactusFW
   m_TagString: Untagged
@@ -81293,6 +82694,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1388528243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1388528237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_032
 --- !u!1 &1394162150
 GameObject:
   m_ObjectHideFlags: 0
@@ -81730,6 +83144,7 @@ GameObject:
   - component: {fileID: 1400806657}
   - component: {fileID: 1400806656}
   - component: {fileID: 1400806655}
+  - component: {fileID: 1400806659}
   m_Layer: 7
   m_Name: SandRock (4)
   m_TagString: Untagged
@@ -81897,6 +83312,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1400806659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1400806653}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_005
 --- !u!1 &1413297961
 GameObject:
   m_ObjectHideFlags: 0
@@ -82088,6 +83516,7 @@ GameObject:
   - component: {fileID: 1414367407}
   - component: {fileID: 1414367406}
   - component: {fileID: 1414367405}
+  - component: {fileID: 1414367409}
   m_Layer: 7
   m_Name: Cactus (15)
   m_TagString: Untagged
@@ -82255,6 +83684,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1414367409
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414367403}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_016
 --- !u!1 &1416013136
 GameObject:
   m_ObjectHideFlags: 0
@@ -82583,6 +84025,7 @@ GameObject:
   - component: {fileID: 1422735716}
   - component: {fileID: 1422735715}
   - component: {fileID: 1422735714}
+  - component: {fileID: 1422735718}
   m_Layer: 7
   m_Name: ForestTree (11)
   m_TagString: Untagged
@@ -82750,6 +84193,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1422735718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1422735712}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_012
 --- !u!1 &1423119682
 GameObject:
   m_ObjectHideFlags: 0
@@ -82763,6 +84219,7 @@ GameObject:
   - component: {fileID: 1423119686}
   - component: {fileID: 1423119685}
   - component: {fileID: 1423119684}
+  - component: {fileID: 1423119688}
   m_Layer: 7
   m_Name: DesertRock (17)
   m_TagString: Untagged
@@ -82930,6 +84387,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1423119688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423119682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_018
 --- !u!1 &1423750790
 GameObject:
   m_ObjectHideFlags: 0
@@ -83155,6 +84625,7 @@ GameObject:
   - component: {fileID: 1436339319}
   - component: {fileID: 1436339318}
   - component: {fileID: 1436339317}
+  - component: {fileID: 1436339321}
   m_Layer: 7
   m_Name: HardRock (3)
   m_TagString: Untagged
@@ -83322,6 +84793,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1436339321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1436339315}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_004
 --- !u!1 &1439909559
 GameObject:
   m_ObjectHideFlags: 0
@@ -83529,6 +85013,7 @@ GameObject:
   - component: {fileID: 1445948046}
   - component: {fileID: 1445948045}
   - component: {fileID: 1445948044}
+  - component: {fileID: 1445948048}
   m_Layer: 7
   m_Name: PalmTree (17)
   m_TagString: Untagged
@@ -83696,6 +85181,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1445948048
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1445948042}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_018
 --- !u!1 &1447540156
 GameObject:
   m_ObjectHideFlags: 0
@@ -83890,6 +85388,7 @@ GameObject:
   - component: {fileID: 1448144782}
   - component: {fileID: 1448144781}
   - component: {fileID: 1448144780}
+  - component: {fileID: 1448144784}
   m_Layer: 7
   m_Name: Cactus (20)
   m_TagString: Untagged
@@ -84057,6 +85556,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1448144784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1448144778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_021
 --- !u!1 &1449105876
 GameObject:
   m_ObjectHideFlags: 0
@@ -84070,6 +85582,7 @@ GameObject:
   - component: {fileID: 1449105880}
   - component: {fileID: 1449105879}
   - component: {fileID: 1449105878}
+  - component: {fileID: 1449105882}
   m_Layer: 7
   m_Name: DesertRock (26)
   m_TagString: Untagged
@@ -84237,6 +85750,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1449105882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1449105876}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_027
 --- !u!1 &1449529153
 GameObject:
   m_ObjectHideFlags: 0
@@ -84805,6 +86331,7 @@ GameObject:
   - component: {fileID: 1462591230}
   - component: {fileID: 1462591229}
   - component: {fileID: 1462591228}
+  - component: {fileID: 1462591232}
   m_Layer: 7
   m_Name: ForestTree (12)
   m_TagString: Untagged
@@ -84972,6 +86499,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1462591232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1462591226}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_013
 --- !u!1 &1463142149
 GameObject:
   m_ObjectHideFlags: 0
@@ -85531,6 +87071,7 @@ GameObject:
   - component: {fileID: 1471997866}
   - component: {fileID: 1471997865}
   - component: {fileID: 1471997864}
+  - component: {fileID: 1471997868}
   m_Layer: 7
   m_Name: PalmTree (30)
   m_TagString: Untagged
@@ -85698,6 +87239,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1471997868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1471997862}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_031
 --- !u!1 &1472646445
 GameObject:
   m_ObjectHideFlags: 0
@@ -85854,6 +87408,7 @@ GameObject:
   - component: {fileID: 1473123337}
   - component: {fileID: 1473123336}
   - component: {fileID: 1473123335}
+  - component: {fileID: 1473123339}
   m_Layer: 7
   m_Name: ForestTree (27)
   m_TagString: Untagged
@@ -86021,6 +87576,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1473123339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1473123333}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_028
 --- !u!1 &1473448652
 GameObject:
   m_ObjectHideFlags: 0
@@ -86034,6 +87602,7 @@ GameObject:
   - component: {fileID: 1473448656}
   - component: {fileID: 1473448655}
   - component: {fileID: 1473448654}
+  - component: {fileID: 1473448658}
   m_Layer: 7
   m_Name: ForestTree (25)
   m_TagString: Untagged
@@ -86201,6 +87770,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1473448658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1473448652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_026
 --- !u!1 &1477090090
 GameObject:
   m_ObjectHideFlags: 0
@@ -86214,6 +87796,7 @@ GameObject:
   - component: {fileID: 1477090094}
   - component: {fileID: 1477090093}
   - component: {fileID: 1477090092}
+  - component: {fileID: 1477090096}
   m_Layer: 7
   m_Name: ForestTreeFW
   m_TagString: Untagged
@@ -86381,6 +87964,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1477090096
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1477090090}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_031
 --- !u!1 &1478377689
 GameObject:
   m_ObjectHideFlags: 0
@@ -101847,6 +103443,7 @@ GameObject:
   - component: {fileID: 1488618372}
   - component: {fileID: 1488618371}
   - component: {fileID: 1488618370}
+  - component: {fileID: 1488618374}
   m_Layer: 7
   m_Name: PalmTree (6)
   m_TagString: Untagged
@@ -102014,6 +103611,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1488618374
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1488618368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_007
 --- !u!1001 &1492902612
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -104208,6 +105818,7 @@ GameObject:
   - component: {fileID: 1531209786}
   - component: {fileID: 1531209785}
   - component: {fileID: 1531209784}
+  - component: {fileID: 1531209788}
   m_Layer: 7
   m_Name: PalmTree (29)
   m_TagString: Untagged
@@ -104375,6 +105986,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1531209788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1531209782}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_030
 --- !u!1 &1532310920
 GameObject:
   m_ObjectHideFlags: 0
@@ -104388,6 +106012,7 @@ GameObject:
   - component: {fileID: 1532310924}
   - component: {fileID: 1532310923}
   - component: {fileID: 1532310922}
+  - component: {fileID: 1532310926}
   m_Layer: 7
   m_Name: PalmTree (14)
   m_TagString: Untagged
@@ -104555,6 +106180,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1532310926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1532310920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_015
 --- !u!1 &1532936744
 GameObject:
   m_ObjectHideFlags: 0
@@ -104568,6 +106206,7 @@ GameObject:
   - component: {fileID: 1532936748}
   - component: {fileID: 1532936747}
   - component: {fileID: 1532936746}
+  - component: {fileID: 1532936750}
   m_Layer: 7
   m_Name: PalmTree (34)
   m_TagString: Untagged
@@ -104735,6 +106374,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1532936750
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1532936744}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_035
 --- !u!1 &1535468697
 GameObject:
   m_ObjectHideFlags: 0
@@ -104748,6 +106400,7 @@ GameObject:
   - component: {fileID: 1535468701}
   - component: {fileID: 1535468700}
   - component: {fileID: 1535468699}
+  - component: {fileID: 1535468703}
   m_Layer: 7
   m_Name: SandRock (10)
   m_TagString: Untagged
@@ -104915,6 +106568,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1535468703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1535468697}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_011
 --- !u!1 &1538462873
 GameObject:
   m_ObjectHideFlags: 0
@@ -104928,6 +106594,7 @@ GameObject:
   - component: {fileID: 1538462877}
   - component: {fileID: 1538462876}
   - component: {fileID: 1538462875}
+  - component: {fileID: 1538462879}
   m_Layer: 7
   m_Name: Cactus (19)
   m_TagString: Untagged
@@ -105095,6 +106762,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1538462879
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1538462873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_020
 --- !u!1001 &1539199400
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -105318,6 +106998,7 @@ GameObject:
   - component: {fileID: 1547802250}
   - component: {fileID: 1547802249}
   - component: {fileID: 1547802248}
+  - component: {fileID: 1547802252}
   m_Layer: 7
   m_Name: ForestTree (19)
   m_TagString: Untagged
@@ -105485,6 +107166,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1547802252
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547802246}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_020
 --- !u!1 &1548015893
 GameObject:
   m_ObjectHideFlags: 0
@@ -105707,6 +107401,7 @@ GameObject:
   - component: {fileID: 1548043715}
   - component: {fileID: 1548043714}
   - component: {fileID: 1548043713}
+  - component: {fileID: 1548043717}
   m_Layer: 7
   m_Name: HardRock (2)
   m_TagString: Untagged
@@ -105874,6 +107569,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1548043717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1548043711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_003
 --- !u!1 &1558572720
 GameObject:
   m_ObjectHideFlags: 0
@@ -106136,6 +107844,7 @@ GameObject:
   - component: {fileID: 1566087254}
   - component: {fileID: 1566087253}
   - component: {fileID: 1566087252}
+  - component: {fileID: 1566087256}
   m_Layer: 7
   m_Name: ForestTree (29)
   m_TagString: Untagged
@@ -106303,6 +108012,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1566087256
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1566087250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_030
 --- !u!1 &1566232262
 GameObject:
   m_ObjectHideFlags: 0
@@ -106764,6 +108486,7 @@ GameObject:
   - component: {fileID: 1597977068}
   - component: {fileID: 1597977067}
   - component: {fileID: 1597977066}
+  - component: {fileID: 1597977070}
   m_Layer: 7
   m_Name: SandRock (6)
   m_TagString: Untagged
@@ -106931,6 +108654,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1597977070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597977064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_007
 --- !u!1 &1598646466
 GameObject:
   m_ObjectHideFlags: 0
@@ -106944,6 +108680,7 @@ GameObject:
   - component: {fileID: 1598646470}
   - component: {fileID: 1598646469}
   - component: {fileID: 1598646468}
+  - component: {fileID: 1598646472}
   m_Layer: 7
   m_Name: PalmTree (12)
   m_TagString: Untagged
@@ -107111,6 +108848,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1598646472
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1598646466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_013
 --- !u!1 &1620071746
 GameObject:
   m_ObjectHideFlags: 0
@@ -107124,6 +108874,7 @@ GameObject:
   - component: {fileID: 1620071750}
   - component: {fileID: 1620071749}
   - component: {fileID: 1620071748}
+  - component: {fileID: 1620071752}
   m_Layer: 7
   m_Name: DarkRockFW (2)
   m_TagString: Untagged
@@ -107291,6 +109042,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1620071752
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1620071746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_014
 --- !u!1 &1624013268
 GameObject:
   m_ObjectHideFlags: 0
@@ -108478,6 +110242,7 @@ GameObject:
   - component: {fileID: 1646136429}
   - component: {fileID: 1646136428}
   - component: {fileID: 1646136427}
+  - component: {fileID: 1646136431}
   m_Layer: 7
   m_Name: PalmTree (9)
   m_TagString: Untagged
@@ -108645,6 +110410,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1646136431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1646136425}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_010
 --- !u!1 &1654397345
 GameObject:
   m_ObjectHideFlags: 0
@@ -108886,6 +110664,7 @@ GameObject:
   - component: {fileID: 1661776921}
   - component: {fileID: 1661776920}
   - component: {fileID: 1661776919}
+  - component: {fileID: 1661776923}
   m_Layer: 7
   m_Name: DesertRock (15)
   m_TagString: Untagged
@@ -109053,6 +110832,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1661776923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1661776917}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_016
 --- !u!1 &1668752390
 GameObject:
   m_ObjectHideFlags: 0
@@ -109218,6 +111010,7 @@ GameObject:
   - component: {fileID: 1678713760}
   - component: {fileID: 1678713759}
   - component: {fileID: 1678713758}
+  - component: {fileID: 1678713762}
   m_Layer: 7
   m_Name: PalmTree (36)
   m_TagString: Untagged
@@ -109385,6 +111178,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1678713762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1678713756}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_037
 --- !u!1 &1699952729
 GameObject:
   m_ObjectHideFlags: 0
@@ -109759,6 +111565,7 @@ GameObject:
   - component: {fileID: 1715800841}
   - component: {fileID: 1715800840}
   - component: {fileID: 1715800839}
+  - component: {fileID: 1715800843}
   m_Layer: 7
   m_Name: DarkRock (10)
   m_TagString: Untagged
@@ -109926,6 +111733,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1715800843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1715800837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_011
 --- !u!1 &1722216160
 GameObject:
   m_ObjectHideFlags: 0
@@ -110091,6 +111911,7 @@ GameObject:
   - component: {fileID: 1726647528}
   - component: {fileID: 1726647527}
   - component: {fileID: 1726647526}
+  - component: {fileID: 1726647530}
   m_Layer: 7
   m_Name: DesertRock (14)
   m_TagString: Untagged
@@ -110258,6 +112079,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1726647530
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1726647524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_015
 --- !u!1 &1728926586
 GameObject:
   m_ObjectHideFlags: 0
@@ -110681,6 +112515,7 @@ GameObject:
   - component: {fileID: 1742350862}
   - component: {fileID: 1742350861}
   - component: {fileID: 1742350860}
+  - component: {fileID: 1742350864}
   m_Layer: 7
   m_Name: PalmTree
   m_TagString: Untagged
@@ -110848,6 +112683,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1742350864
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1742350858}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_001
 --- !u!1 &1745364196
 GameObject:
   m_ObjectHideFlags: 0
@@ -111160,6 +113008,7 @@ GameObject:
   - component: {fileID: 1746514755}
   - component: {fileID: 1746514754}
   - component: {fileID: 1746514753}
+  - component: {fileID: 1746514757}
   m_Layer: 7
   m_Name: PalmTree (1)
   m_TagString: Untagged
@@ -111327,6 +113176,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1746514757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1746514751}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_002
 --- !u!114 &1748452731 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3127279816642861707, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -111529,6 +113391,7 @@ GameObject:
   - component: {fileID: 1755593527}
   - component: {fileID: 1755593526}
   - component: {fileID: 1755593525}
+  - component: {fileID: 1755593529}
   m_Layer: 7
   m_Name: Cactus (26)
   m_TagString: Untagged
@@ -111696,6 +113559,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1755593529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1755593523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_027
 --- !u!1 &1758165762
 GameObject:
   m_ObjectHideFlags: 0
@@ -112037,6 +113913,7 @@ GameObject:
   - component: {fileID: 1768936853}
   - component: {fileID: 1768936852}
   - component: {fileID: 1768936851}
+  - component: {fileID: 1768936855}
   m_Layer: 7
   m_Name: HardRock (5)
   m_TagString: Untagged
@@ -112204,6 +114081,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1768936855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1768936849}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_006
 --- !u!1001 &1775404977
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -112427,6 +114317,7 @@ GameObject:
   - component: {fileID: 1788739547}
   - component: {fileID: 1788739546}
   - component: {fileID: 1788739545}
+  - component: {fileID: 1788739549}
   m_Layer: 7
   m_Name: DesertRock (18)
   m_TagString: Untagged
@@ -112594,6 +114485,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1788739549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1788739543}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_019
 --- !u!224 &1790660396 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -112623,6 +114527,7 @@ GameObject:
   - component: {fileID: 1794949402}
   - component: {fileID: 1794949401}
   - component: {fileID: 1794949400}
+  - component: {fileID: 1794949404}
   m_Layer: 7
   m_Name: PalmTree (33)
   m_TagString: Untagged
@@ -112790,6 +114695,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1794949404
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1794949398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_034
 --- !u!1001 &1796904083
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -112987,6 +114905,7 @@ GameObject:
   - component: {fileID: 1803881665}
   - component: {fileID: 1803881664}
   - component: {fileID: 1803881663}
+  - component: {fileID: 1803881667}
   m_Layer: 7
   m_Name: ForestTree (14)
   m_TagString: Untagged
@@ -113154,6 +115073,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1803881667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1803881661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_015
 --- !u!224 &1805442465 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -113183,6 +115115,7 @@ GameObject:
   - component: {fileID: 1810266189}
   - component: {fileID: 1810266188}
   - component: {fileID: 1810266187}
+  - component: {fileID: 1810266191}
   m_Layer: 7
   m_Name: DesertRock (25)
   m_TagString: Untagged
@@ -113350,6 +115283,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1810266191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1810266185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_026
 --- !u!224 &1811113677 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -113500,6 +115446,7 @@ GameObject:
   - component: {fileID: 1822844560}
   - component: {fileID: 1822844559}
   - component: {fileID: 1822844558}
+  - component: {fileID: 1822844562}
   m_Layer: 7
   m_Name: DesertRock (19)
   m_TagString: Untagged
@@ -113667,6 +115614,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1822844562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822844556}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_020
 --- !u!1001 &1828010849
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -261006,6 +262966,7 @@ GameObject:
   - component: {fileID: 1841811962}
   - component: {fileID: 1841811961}
   - component: {fileID: 1841811960}
+  - component: {fileID: 1841811964}
   m_Layer: 7
   m_Name: HardRock (4)
   m_TagString: Untagged
@@ -261173,6 +263134,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1841811964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1841811958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_005
 --- !u!1 &1855764027
 GameObject:
   m_ObjectHideFlags: 0
@@ -261505,6 +263479,7 @@ GameObject:
   - component: {fileID: 1866033578}
   - component: {fileID: 1866033577}
   - component: {fileID: 1866033576}
+  - component: {fileID: 1866033580}
   m_Layer: 7
   m_Name: DarkRock (8)
   m_TagString: Untagged
@@ -261672,6 +263647,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1866033580
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1866033574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_009
 --- !u!1 &1873320734
 GameObject:
   m_ObjectHideFlags: 0
@@ -261760,6 +263748,7 @@ GameObject:
   - component: {fileID: 1875834217}
   - component: {fileID: 1875834216}
   - component: {fileID: 1875834215}
+  - component: {fileID: 1875834219}
   m_Layer: 7
   m_Name: DesertRock
   m_TagString: Untagged
@@ -261927,6 +263916,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1875834219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1875834213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_001
 --- !u!1 &1877419283
 GameObject:
   m_ObjectHideFlags: 0
@@ -262254,6 +264256,7 @@ GameObject:
   - component: {fileID: 1895548940}
   - component: {fileID: 1895548939}
   - component: {fileID: 1895548938}
+  - component: {fileID: 1895548942}
   m_Layer: 7
   m_Name: SandRock (1)
   m_TagString: Untagged
@@ -262421,6 +264424,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1895548942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1895548936}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: SandRock_002
 --- !u!1 &1899947780
 GameObject:
   m_ObjectHideFlags: 0
@@ -263220,6 +265236,7 @@ GameObject:
   - component: {fileID: 1928801136}
   - component: {fileID: 1928801135}
   - component: {fileID: 1928801134}
+  - component: {fileID: 1928801138}
   m_Layer: 7
   m_Name: Cactus (14)
   m_TagString: Untagged
@@ -263387,6 +265404,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1928801138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1928801132}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_015
 --- !u!1 &1931380151
 GameObject:
   m_ObjectHideFlags: 0
@@ -263616,6 +265646,7 @@ GameObject:
   - component: {fileID: 1945197491}
   - component: {fileID: 1945197490}
   - component: {fileID: 1945197489}
+  - component: {fileID: 1945197493}
   m_Layer: 7
   m_Name: ForestTree (16)
   m_TagString: Untagged
@@ -263783,6 +265814,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1945197493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1945197487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_017
 --- !u!1 &1950740301
 GameObject:
   m_ObjectHideFlags: 0
@@ -263796,6 +265840,7 @@ GameObject:
   - component: {fileID: 1950740305}
   - component: {fileID: 1950740304}
   - component: {fileID: 1950740303}
+  - component: {fileID: 1950740307}
   m_Layer: 7
   m_Name: Cactus (6)
   m_TagString: Untagged
@@ -263963,6 +266008,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1950740307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1950740301}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_007
 --- !u!1001 &1951118715
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -264311,6 +266369,7 @@ GameObject:
   - component: {fileID: 1968999274}
   - component: {fileID: 1968999273}
   - component: {fileID: 1968999272}
+  - component: {fileID: 1968999276}
   m_Layer: 7
   m_Name: DarkRock (4)
   m_TagString: Untagged
@@ -264478,6 +266537,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1968999276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1968999270}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_005
 --- !u!1 &1973566292
 GameObject:
   m_ObjectHideFlags: 0
@@ -264761,6 +266833,7 @@ GameObject:
   - component: {fileID: 1980069780}
   - component: {fileID: 1980069779}
   - component: {fileID: 1980069778}
+  - component: {fileID: 1980069782}
   m_Layer: 7
   m_Name: PalmTree (8)
   m_TagString: Untagged
@@ -264928,6 +267001,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1980069782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1980069776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_009
 --- !u!1001 &1980763522
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -265305,6 +267391,7 @@ GameObject:
   - component: {fileID: 1988329302}
   - component: {fileID: 1988329301}
   - component: {fileID: 1988329300}
+  - component: {fileID: 1988329304}
   m_Layer: 7
   m_Name: PalmTree (13)
   m_TagString: Untagged
@@ -265472,6 +267559,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1988329304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1988329298}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_014
 --- !u!1 &1989126192
 GameObject:
   m_ObjectHideFlags: 0
@@ -265696,6 +267796,7 @@ GameObject:
   - component: {fileID: 1996048491}
   - component: {fileID: 1996048490}
   - component: {fileID: 1996048489}
+  - component: {fileID: 1996048493}
   m_Layer: 7
   m_Name: ForestTreeFW (1)
   m_TagString: Untagged
@@ -265863,6 +267964,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1996048493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996048487}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_032
 --- !u!114 &1997530025 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3127279816642861707, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -266065,6 +268179,7 @@ GameObject:
   - component: {fileID: 2003962906}
   - component: {fileID: 2003962905}
   - component: {fileID: 2003962904}
+  - component: {fileID: 2003962908}
   m_Layer: 7
   m_Name: PalmTree (32)
   m_TagString: Untagged
@@ -266232,6 +268347,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2003962908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003962902}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_033
 --- !u!1 &2010646362
 GameObject:
   m_ObjectHideFlags: 0
@@ -266245,6 +268373,7 @@ GameObject:
   - component: {fileID: 2010646366}
   - component: {fileID: 2010646365}
   - component: {fileID: 2010646364}
+  - component: {fileID: 2010646368}
   m_Layer: 7
   m_Name: Cactus (11)
   m_TagString: Untagged
@@ -266412,6 +268541,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2010646368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010646362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_012
 --- !u!1 &2011279106
 GameObject:
   m_ObjectHideFlags: 0
@@ -266425,6 +268567,7 @@ GameObject:
   - component: {fileID: 2011279110}
   - component: {fileID: 2011279109}
   - component: {fileID: 2011279108}
+  - component: {fileID: 2011279112}
   m_Layer: 7
   m_Name: PalmTree (22)
   m_TagString: Untagged
@@ -266592,6 +268735,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2011279112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011279106}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_023
 --- !u!1 &2013407578
 GameObject:
   m_ObjectHideFlags: 0
@@ -266800,6 +268956,7 @@ GameObject:
   - component: {fileID: 2027150623}
   - component: {fileID: 2027150622}
   - component: {fileID: 2027150621}
+  - component: {fileID: 2027150625}
   m_Layer: 7
   m_Name: DarkRock (7)
   m_TagString: Untagged
@@ -266967,6 +269124,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2027150625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2027150619}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_008
 --- !u!114 &2029059501 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3127279816642861707, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -266991,6 +269161,7 @@ GameObject:
   - component: {fileID: 2030480704}
   - component: {fileID: 2030480703}
   - component: {fileID: 2030480702}
+  - component: {fileID: 2030480706}
   m_Layer: 7
   m_Name: DesertRock (8)
   m_TagString: Untagged
@@ -267158,6 +269329,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2030480706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2030480700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_009
 --- !u!1 &2030884985
 GameObject:
   m_ObjectHideFlags: 0
@@ -267601,6 +269785,7 @@ GameObject:
   - component: {fileID: 2041305352}
   - component: {fileID: 2041305351}
   - component: {fileID: 2041305350}
+  - component: {fileID: 2041305354}
   m_Layer: 7
   m_Name: ForestTreeFW (2)
   m_TagString: Untagged
@@ -267768,6 +269953,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2041305354
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2041305348}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_033
 --- !u!1 &2044318874
 GameObject:
   m_ObjectHideFlags: 0
@@ -267853,6 +270051,7 @@ GameObject:
   - component: {fileID: 2052994379}
   - component: {fileID: 2052994378}
   - component: {fileID: 2052994377}
+  - component: {fileID: 2052994381}
   m_Layer: 7
   m_Name: PalmTree (31)
   m_TagString: Untagged
@@ -268020,6 +270219,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2052994381
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2052994375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_032
 --- !u!1 &2058175584
 GameObject:
   m_ObjectHideFlags: 0
@@ -268033,6 +270245,7 @@ GameObject:
   - component: {fileID: 2058175588}
   - component: {fileID: 2058175587}
   - component: {fileID: 2058175586}
+  - component: {fileID: 2058175590}
   m_Layer: 7
   m_Name: DarkRockFW (1)
   m_TagString: Untagged
@@ -268200,6 +270413,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2058175590
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2058175584}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DarkRock_013
 --- !u!1 &2066298283
 GameObject:
   m_ObjectHideFlags: 0
@@ -268356,6 +270582,7 @@ GameObject:
   - component: {fileID: 2068765462}
   - component: {fileID: 2068765461}
   - component: {fileID: 2068765460}
+  - component: {fileID: 2068765464}
   m_Layer: 7
   m_Name: HardRock (15)
   m_TagString: Untagged
@@ -268523,6 +270750,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2068765464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2068765458}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: HardRock_016
 --- !u!1 &2069886200
 GameObject:
   m_ObjectHideFlags: 0
@@ -268536,6 +270776,7 @@ GameObject:
   - component: {fileID: 2069886204}
   - component: {fileID: 2069886203}
   - component: {fileID: 2069886202}
+  - component: {fileID: 2069886206}
   m_Layer: 7
   m_Name: ForestTree (9)
   m_TagString: Untagged
@@ -268703,6 +270944,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2069886206
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069886200}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_010
 --- !u!1 &2071135163
 GameObject:
   m_ObjectHideFlags: 0
@@ -268716,6 +270970,7 @@ GameObject:
   - component: {fileID: 2071135167}
   - component: {fileID: 2071135166}
   - component: {fileID: 2071135165}
+  - component: {fileID: 2071135169}
   m_Layer: 7
   m_Name: Cactus (30)
   m_TagString: Untagged
@@ -268883,6 +271138,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2071135169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2071135163}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_031
 --- !u!224 &2071902747 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
@@ -268912,6 +271180,7 @@ GameObject:
   - component: {fileID: 2072196576}
   - component: {fileID: 2072196575}
   - component: {fileID: 2072196574}
+  - component: {fileID: 2072196578}
   m_Layer: 7
   m_Name: Cactus (25)
   m_TagString: Untagged
@@ -269079,6 +271348,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2072196578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2072196572}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: Cactus_026
 --- !u!1 &2072221801
 GameObject:
   m_ObjectHideFlags: 0
@@ -269092,6 +271374,7 @@ GameObject:
   - component: {fileID: 2072221805}
   - component: {fileID: 2072221804}
   - component: {fileID: 2072221803}
+  - component: {fileID: 2072221807}
   m_Layer: 7
   m_Name: ForestTree (7)
   m_TagString: Untagged
@@ -269259,6 +271542,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2072221807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2072221801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_008
 --- !u!1 &2072558202
 GameObject:
   m_ObjectHideFlags: 0
@@ -270215,6 +272511,7 @@ GameObject:
   - component: {fileID: 2104964699}
   - component: {fileID: 2104964698}
   - component: {fileID: 2104964697}
+  - component: {fileID: 2104964701}
   m_Layer: 7
   m_Name: DesertRock (4)
   m_TagString: Untagged
@@ -270382,6 +272679,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2104964701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2104964695}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_005
 --- !u!1 &2105608296
 GameObject:
   m_ObjectHideFlags: 0
@@ -270395,6 +272705,7 @@ GameObject:
   - component: {fileID: 2105608300}
   - component: {fileID: 2105608299}
   - component: {fileID: 2105608298}
+  - component: {fileID: 2105608302}
   m_Layer: 7
   m_Name: PalmTree (11)
   m_TagString: Untagged
@@ -270562,6 +272873,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2105608302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2105608296}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_012
 --- !u!1 &2108444248
 GameObject:
   m_ObjectHideFlags: 0
@@ -270964,6 +273288,7 @@ GameObject:
   - component: {fileID: 2116932496}
   - component: {fileID: 2116932495}
   - component: {fileID: 2116932494}
+  - component: {fileID: 2116932498}
   m_Layer: 7
   m_Name: ForestTree (22)
   m_TagString: Untagged
@@ -271131,6 +273456,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2116932498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2116932492}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: ForestTree_023
 --- !u!1 &2128421902
 GameObject:
   m_ObjectHideFlags: 0
@@ -271177,6 +273515,7 @@ GameObject:
   - component: {fileID: 2129640255}
   - component: {fileID: 2129640254}
   - component: {fileID: 2129640253}
+  - component: {fileID: 2129640257}
   m_Layer: 7
   m_Name: DesertRock (9)
   m_TagString: Untagged
@@ -271344,6 +273683,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2129640257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2129640251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: DesertRock_010
 --- !u!1 &2130886321
 GameObject:
   m_ObjectHideFlags: 0
@@ -271357,6 +273709,7 @@ GameObject:
   - component: {fileID: 2130886325}
   - component: {fileID: 2130886324}
   - component: {fileID: 2130886323}
+  - component: {fileID: 2130886327}
   m_Layer: 7
   m_Name: PalmTree (25)
   m_TagString: Untagged
@@ -271524,6 +273877,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2130886327
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2130886321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98da87420ee20404c8d419bafe31b986, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SaveableResource
+  objectID: PalmTree_026
 --- !u!224 &2142235657 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1532958371980318630, guid: a4ecb3875bcc78c479b8fcd3f6b43877, type: 3}
