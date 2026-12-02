@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4297251361020042976}
   - component: {fileID: 6509023393991457306}
-  - component: {fileID: 8538856116253955597}
   - component: {fileID: -5065040586772642054}
+  - component: {fileID: 2737429081400663643}
   m_Layer: 0
   m_Name: Wood
   m_TagString: Untagged
@@ -93,19 +93,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &8538856116253955597
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8997705771300099511}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7131557d64fd754d8f540587425b0b5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WoodPickup
-  woodItem: {fileID: 11400000, guid: 660d801cdd98a60469241831ba39843e, type: 2}
 --- !u!61 &-5065040586772642054
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -152,3 +139,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &2737429081400663643
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8997705771300099511}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: 660d801cdd98a60469241831ba39843e, type: 2}
+  pickupDistance: 1.5

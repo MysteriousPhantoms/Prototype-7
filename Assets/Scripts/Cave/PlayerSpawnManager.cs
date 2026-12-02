@@ -4,6 +4,11 @@ public class PlayerSpawnManager : MonoBehaviour
 {
     private void Start()
     {
+        if (SaveManager.LoadingFromSave)
+        {
+            return;
+        }
+
         if (SceneTransitionManager.Instance == null)
             return;
 
@@ -12,7 +17,8 @@ public class PlayerSpawnManager : MonoBehaviour
             return;
 
         GameObject player =
-            GameObject.FindGameObjectWithTag("Player");
+            GameObject.FindGameObjectWithTag(
+                "Player");
 
         if (player == null)
             return;

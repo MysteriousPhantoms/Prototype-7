@@ -6,6 +6,11 @@ public class MainMenuManager : MonoBehaviour
 {
     public void PlayGame()
     {
+        if (SaveManager.Instance != null)
+        {
+            SaveManager.Instance.DeleteSave();
+        }
+
         SceneManager.LoadScene(
             "Development");
     }
@@ -18,7 +23,9 @@ public class MainMenuManager : MonoBehaviour
 
         if (!File.Exists(savePath))
         {
-            Debug.Log("No Save Found");
+            Debug.Log(
+                "No Save Found");
+
             return;
         }
 
@@ -26,8 +33,18 @@ public class MainMenuManager : MonoBehaviour
             JsonUtility.FromJson<SaveData>(
                 File.ReadAllText(savePath));
 
+        SaveManager.LoadingFromSave = true;
+
         SceneManager.LoadScene(
             data.currentScene);
+    }
+
+    public void ClearSave()
+    {
+        if (SaveManager.Instance != null)
+        {
+            SaveManager.Instance.DeleteSave();
+        }
     }
 
     public void QuitGame()

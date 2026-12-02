@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5110554882307883110}
   - component: {fileID: 8395394796637119790}
   - component: {fileID: 2218968432981898503}
-  - component: {fileID: 1778322859990894486}
+  - component: {fileID: -4326148271046010161}
   m_Layer: 0
   m_Name: HardStone
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.0625, y: 0.625}
   m_EdgeRadius: 0
---- !u!114 &1778322859990894486
+--- !u!114 &-4326148271046010161
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 8270122856999114695}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: 4f2c05083c072c14385cd555a53d0231, type: 2}
+  pickupDistance: 1.5

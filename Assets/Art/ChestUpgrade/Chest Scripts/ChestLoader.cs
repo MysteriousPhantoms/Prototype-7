@@ -13,6 +13,12 @@ public class ChestLoader : MonoBehaviour
 
     private void Start()
     {
+        if (SaveManager.Instance != null &&
+            SaveManager.Instance.SaveExists())
+        {
+            return;
+        }
+
         if (chestData == null)
             return;
 
@@ -74,8 +80,7 @@ public class ChestLoader : MonoBehaviour
             ItemData item =
                 ItemDatabase.Instance
                     .GetItemByName(
-                        saveData.items[i]
-                            .itemName);
+                        saveData.items[i].itemName);
 
             if (item == null)
                 continue;
@@ -88,8 +93,7 @@ public class ChestLoader : MonoBehaviour
             newItem.InitialiseItem(item);
 
             newItem.count =
-                saveData.items[i]
-                    .amount;
+                saveData.items[i].amount;
 
             newItem.RefreshCount();
 

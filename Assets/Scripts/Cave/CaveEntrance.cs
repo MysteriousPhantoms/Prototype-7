@@ -6,6 +6,9 @@ public class CaveEntrance : MonoBehaviour
 {
     public string caveSceneName = "Cave";
 
+    public string destinationSpawnPoint =
+        "CaveEntrance";
+
     private bool playerNearby;
 
     private void Update()
@@ -15,11 +18,16 @@ public class CaveEntrance : MonoBehaviour
 
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
-            SceneManager.LoadScene(caveSceneName);
+            SceneTransitionData.spawnPointID =
+                destinationSpawnPoint;
+
+            SceneManager.LoadScene(
+                caveSceneName);
         }
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerEnter2D(
+        Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
@@ -27,7 +35,8 @@ public class CaveEntrance : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit2D(Collider2D other)
+    private void OnTriggerExit2D(
+        Collider2D other)
     {
         if (other.CompareTag("Player"))
         {

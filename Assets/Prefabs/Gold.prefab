@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8233784917706234088}
   - component: {fileID: 3254842756056488880}
   - component: {fileID: 3614748336690965184}
-  - component: {fileID: 1228711459378333317}
+  - component: {fileID: -5768384832012212092}
   m_Layer: 0
   m_Name: Gold
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.125, y: 1}
   m_EdgeRadius: 0
---- !u!114 &1228711459378333317
+--- !u!114 &-5768384832012212092
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 2059616539149487172}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 11400000, guid: 81d0af0945fce9945a7269bd8ab49b6c, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: 81d0af0945fce9945a7269bd8ab49b6c, type: 2}
+  pickupDistance: 1.5

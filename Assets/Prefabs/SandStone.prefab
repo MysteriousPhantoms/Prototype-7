@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4275708175391730776}
   - component: {fileID: 3188716849326846777}
-  - component: {fileID: 8961434659551350120}
   - component: {fileID: 8128477571569481299}
+  - component: {fileID: 8725404789920383261}
   m_Layer: 0
   m_Name: SandStone
   m_TagString: Untagged
@@ -93,19 +93,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &8961434659551350120
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3788267060747430846}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 11400000, guid: 00651bac00dd56741b0c385d66af8181, type: 2}
 --- !u!61 &8128477571569481299
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -152,3 +139,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &8725404789920383261
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3788267060747430846}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: 00651bac00dd56741b0c385d66af8181, type: 2}
+  pickupDistance: 1.5

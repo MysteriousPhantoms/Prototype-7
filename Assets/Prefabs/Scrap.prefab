@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5336344328102030210}
   - component: {fileID: 3087229839247952493}
   - component: {fileID: 3092831247343559238}
-  - component: {fileID: 7120148229051054081}
+  - component: {fileID: 1229650173764339920}
   m_Layer: 0
   m_Name: Scrap
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.875, y: 0.9375}
   m_EdgeRadius: 0
---- !u!114 &7120148229051054081
+--- !u!114 &1229650173764339920
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 2469210127615221494}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 11400000, guid: a20d3bb63ce15e741addab7fdeb4c092, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: a20d3bb63ce15e741addab7fdeb4c092, type: 2}
+  pickupDistance: 1.5

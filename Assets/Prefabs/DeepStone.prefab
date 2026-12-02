@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 389146575155053916}
   - component: {fileID: 5059055420041045326}
   - component: {fileID: 823490086737919050}
-  - component: {fileID: 2110288240591985867}
+  - component: {fileID: 1030278514327690745}
   m_Layer: 0
   m_Name: DeepStone
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.125, y: 0.875}
   m_EdgeRadius: 0
---- !u!114 &2110288240591985867
+--- !u!114 &1030278514327690745
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 723875062307507082}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 11400000, guid: c2d4313e0d92c6d4591787d6fa8a2205, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: c2d4313e0d92c6d4591787d6fa8a2205, type: 2}
+  pickupDistance: 1.5

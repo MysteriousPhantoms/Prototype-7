@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1068058446893300047}
   - component: {fileID: 2901929031337233456}
   - component: {fileID: 3385698332504459872}
-  - component: {fileID: 8973142280262327472}
+  - component: {fileID: 1535894406483066172}
   m_Layer: 0
   m_Name: DarkStone
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &8973142280262327472
+--- !u!114 &1535894406483066172
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 7668655066140890794}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 11400000, guid: a55a7175466550645805bffe501581b7, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: a55a7175466550645805bffe501581b7, type: 2}
+  pickupDistance: 1.5

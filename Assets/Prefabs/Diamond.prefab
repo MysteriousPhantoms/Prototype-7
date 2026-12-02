@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4428514352642444216}
   - component: {fileID: 8850182397900215004}
   - component: {fileID: 4382800708065722156}
-  - component: {fileID: 3963111270844870533}
+  - component: {fileID: 3295534942265688602}
   m_Layer: 0
   m_Name: Diamond
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &3963111270844870533
+--- !u!114 &3295534942265688602
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 6098220061090428592}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: 64540245dc156fc4785a0ed6003a2412, type: 2}
+  pickupDistance: 1.5

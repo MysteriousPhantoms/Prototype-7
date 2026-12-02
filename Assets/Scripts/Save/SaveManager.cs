@@ -6,6 +6,8 @@ using System.IO;
 public class SaveManager : MonoBehaviour
 {
     public static SaveManager Instance;
+    
+    public static bool LoadingFromSave;
 
     private string savePath;
 
@@ -118,14 +120,14 @@ public class SaveManager : MonoBehaviour
                     chestSave);
             }
         }
-        
+
         InventoryManager inventory =
             InventoryManager.Instance;
 
         if (inventory != null)
         {
             foreach (InventorySlot slot in
-                inventory.inventorySlots)
+                     inventory.inventorySlots)
             {
                 if (slot.currentItem == null)
                     continue;
@@ -143,7 +145,7 @@ public class SaveManager : MonoBehaviour
             }
 
             foreach (InventorySlot slot in
-                inventory.toolbarSlots)
+                     inventory.toolbarSlots)
             {
                 if (slot.currentItem == null)
                     continue;
@@ -171,14 +173,14 @@ public class SaveManager : MonoBehaviour
             json);
 
         Debug.Log("Game Saved");
-        
+
         if (SaveNotificationUI.Instance != null)
         {
             SaveNotificationUI.Instance
                 .ShowMessage(
                     "Game Saved");
         }
-        
+
         Debug.Log(savePath);
     }
 
@@ -204,7 +206,7 @@ public class SaveManager : MonoBehaviour
             return;
 
         foreach (InventorySlot slot in
-            inventory.inventorySlots)
+                 inventory.inventorySlots)
         {
             if (slot.currentItem != null)
             {
@@ -216,7 +218,7 @@ public class SaveManager : MonoBehaviour
         }
 
         foreach (InventorySlot slot in
-            inventory.toolbarSlots)
+                 inventory.toolbarSlots)
         {
             if (slot.currentItem != null)
             {
@@ -316,7 +318,7 @@ public class SaveManager : MonoBehaviour
                 new System.Collections.Generic.List<string>(
                     data.destroyedObjects);
         }
-        
+
         if (ChestSaveSystem.Instance != null)
         {
             foreach (ChestSaveData chestData in
@@ -372,7 +374,7 @@ public class SaveManager : MonoBehaviour
         }
 
         Debug.Log("Game Loaded");
-        
+
         if (SaveNotificationUI.Instance != null)
         {
             SaveNotificationUI.Instance
@@ -384,5 +386,31 @@ public class SaveManager : MonoBehaviour
     public bool SaveExists()
     {
         return File.Exists(savePath);
+    }
+
+    public void DeleteSave()
+    {
+        if (File.Exists(savePath))
+        {
+            File.Delete(savePath);
+
+            Debug.Log("Save Deleted");
+
+            if (SaveNotificationUI.Instance != null)
+            {
+                SaveNotificationUI.Instance
+                    .ShowMessage(
+                        "Progress Reset");
+            }
+        }
+        else
+        {
+            if (SaveNotificationUI.Instance != null)
+            {
+                SaveNotificationUI.Instance
+                    .ShowMessage(
+                        "No Save Found");
+            }
+        }
     }
 }

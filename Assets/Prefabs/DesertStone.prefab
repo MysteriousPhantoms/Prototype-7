@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4698216659569104100}
   - component: {fileID: 7828307937468410442}
   - component: {fileID: 1665402692301095839}
-  - component: {fileID: 4260503510203013834}
+  - component: {fileID: -6558207287179578261}
   m_Layer: 0
   m_Name: DesertStone
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!114 &4260503510203013834
+--- !u!114 &-6558207287179578261
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 5835648679733855660}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1cc65f7e806fc694eba702d51c26b166, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::StonePickup
-  stoneItem: {fileID: 11400000, guid: 25d9a25c2518f04478d2459fd5d6a81b, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: 25d9a25c2518f04478d2459fd5d6a81b, type: 2}
+  pickupDistance: 1.5

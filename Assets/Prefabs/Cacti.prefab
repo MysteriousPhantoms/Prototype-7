@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 1020373073640137706}
   - component: {fileID: 7241053675207387858}
   - component: {fileID: 2888301400510830281}
-  - component: {fileID: 3088215316653270916}
+  - component: {fileID: 8876375820361757693}
   m_Layer: 0
   m_Name: Cacti
   m_TagString: Untagged
@@ -139,7 +139,7 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.875, y: 1}
   m_EdgeRadius: 0
---- !u!114 &3088215316653270916
+--- !u!114 &8876375820361757693
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -148,7 +148,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 4227684294116175625}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7131557d64fd754d8f540587425b0b5, type: 3}
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WoodPickup
-  woodItem: {fileID: 11400000, guid: 97300934eb467fe41871d6d5fb717043, type: 2}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: 97300934eb467fe41871d6d5fb717043, type: 2}
+  pickupDistance: 1.5

@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 8920152102968956503}
   - component: {fileID: 5242291320172096506}
-  - component: {fileID: 7306166466925714660}
   - component: {fileID: 7534897908495713322}
+  - component: {fileID: -6218019817168733877}
   m_Layer: 0
   m_Name: PalmWood
   m_TagString: Untagged
@@ -93,19 +93,6 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!114 &7306166466925714660
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8833156604075674889}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a7131557d64fd754d8f540587425b0b5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::WoodPickup
-  woodItem: {fileID: 11400000, guid: e10924ee44c92f5449a3512e4cd1f3a1, type: 2}
 --- !u!61 &7534897908495713322
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -152,3 +139,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &-6218019817168733877
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8833156604075674889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8598555458457654d85a74d4529d80a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
+  item: {fileID: 11400000, guid: e10924ee44c92f5449a3512e4cd1f3a1, type: 2}
+  pickupDistance: 1.5
