@@ -4,8 +4,22 @@ public class PlayerSpawnManager : MonoBehaviour
 {
     private void Start()
     {
+        Debug.Log(
+            "LoadingFromSave = " +
+            SaveManager.LoadingFromSave);
+
+        if (SceneTransitionManager.Instance != null)
+        {
+            Debug.Log(
+                "SpawnPointID = " +
+                SceneTransitionManager.Instance.spawnPointID);
+        }
+
         if (SaveManager.LoadingFromSave)
         {
+            Debug.Log(
+                "Skipped because loading save");
+
             return;
         }
 
@@ -17,8 +31,7 @@ public class PlayerSpawnManager : MonoBehaviour
             return;
 
         GameObject player =
-            GameObject.FindGameObjectWithTag(
-                "Player");
+            GameObject.FindGameObjectWithTag("Player");
 
         if (player == null)
             return;
@@ -32,6 +45,10 @@ public class PlayerSpawnManager : MonoBehaviour
             if (point.spawnPointID ==
                 SceneTransitionManager.Instance.spawnPointID)
             {
+                Debug.Log(
+                    "Moving player to " +
+                    point.spawnPointID);
+
                 player.transform.position =
                     point.transform.position;
 

@@ -3,15 +3,23 @@ using UnityEngine.InputSystem;
 
 public class ChestInteract : MonoBehaviour
 {
-    public ChestData chestData;
-
     public GameObject chestUI;
+
     public GameObject inventoryUI;
 
     public Animator animator;
 
     private bool playerNearby;
+
     private bool opened;
+
+    private ChestLoader chestLoader;
+
+    private void Start()
+    {
+        chestLoader =
+            GetComponent<ChestLoader>();
+    }
 
     private void Update()
     {
@@ -28,6 +36,24 @@ public class ChestInteract : MonoBehaviour
     {
         opened = !opened;
 
+        if (opened)
+        {
+            if (ChestUIManager.Instance != null)
+            {
+                ChestUIManager.Instance
+                    .OpenChest(
+                        chestLoader);
+            }
+        }
+        else
+        {
+            if (ChestUIManager.Instance != null)
+            {
+                ChestUIManager.Instance
+                    .CloseChest();
+            }
+        }
+
         if (chestUI != null)
         {
             chestUI.SetActive(opened);
@@ -40,11 +66,14 @@ public class ChestInteract : MonoBehaviour
 
         if (animator != null)
         {
-            animator.SetBool("Open", opened);
+            animator.SetBool(
+                "Open",
+                opened);
         }
     }
 
-    private void OnTriggerEnter2D(Collider2D other)
+    private void OnTriggerEnter2D(
+        Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
@@ -52,13 +81,21 @@ public class ChestInteract : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit2D(Collider2D other)
+    private void OnTriggerExit2D(
+        Collider2D other)
     {
         if (!other.CompareTag("Player"))
             return;
 
         playerNearby = false;
+
         opened = false;
+
+        if (ChestUIManager.Instance != null)
+        {
+            ChestUIManager.Instance
+                .CloseChest();
+        }
 
         if (chestUI != null)
         {
@@ -72,7 +109,9 @@ public class ChestInteract : MonoBehaviour
 
         if (animator != null)
         {
-            animator.SetBool("Open", false);
+            animator.SetBool(
+                "Open",
+                false);
         }
     }
 }

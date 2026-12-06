@@ -97,20 +97,17 @@ public class SaveManager : MonoBehaviour
                 chestSave.chestID =
                     chest.chestID;
 
-                foreach (InventorySlot slot in
-                         chest.chestSlots)
+                foreach (ChestItemData item in
+                         chest.runtimeData.items)
                 {
-                    if (slot.currentItem == null)
-                        continue;
-
                     ChestItemData itemData =
                         new ChestItemData();
 
                     itemData.itemName =
-                        slot.currentItem.item.itemName;
+                        item.itemName;
 
                     itemData.amount =
-                        slot.currentItem.count;
+                        item.amount;
 
                     chestSave.items.Add(
                         itemData);
@@ -189,6 +186,13 @@ public class SaveManager : MonoBehaviour
         if (!File.Exists(savePath))
         {
             Debug.Log("No Save Found");
+
+            if (SaveNotificationUI.Instance != null)
+            {
+                SaveNotificationUI.Instance
+                    .ShowMessage("No Save Found");
+            }
+
             return;
         }
 
@@ -380,6 +384,32 @@ public class SaveManager : MonoBehaviour
             SaveNotificationUI.Instance
                 .ShowMessage(
                     "Game Loaded");
+        }
+    }
+
+    public void SaveGameButton()
+    {
+        Debug.Log("SAVE BUTTON PRESSED");
+
+        SaveGame();
+
+        if (SaveNotificationUI.Instance != null)
+        {
+            SaveNotificationUI.Instance
+                .ShowMessage("Game Saved");
+        }
+    }
+
+    public void LoadGameButton()
+    {
+        Debug.Log("LOAD BUTTON PRESSED");
+
+        LoadGame();
+
+        if (SaveNotificationUI.Instance != null)
+        {
+            SaveNotificationUI.Instance
+                .ShowMessage("Game Loaded");
         }
     }
 

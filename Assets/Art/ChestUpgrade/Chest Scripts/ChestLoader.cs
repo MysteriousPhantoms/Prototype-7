@@ -5,100 +5,44 @@ public class ChestLoader : MonoBehaviour
     [Header("Save")]
     public string chestID;
 
+    [Header("Starting Items")]
     public ChestData chestData;
 
-    public InventorySlot[] chestSlots;
-
-    public InventoryItem itemPrefab;
+    [HideInInspector]
+    public ChestSaveData runtimeData = new ChestSaveData();
 
     private void Start()
     {
-        if (SaveManager.Instance != null &&
-            SaveManager.Instance.SaveExists())
-        {
+        runtimeData.chestID = chestID;
+
+        if (runtimeData.items.Count > 0)
             return;
-        }
 
         if (chestData == null)
             return;
 
-        for (int i = 0;
-             i < chestData.items.Length &&
-             i < chestSlots.Length;
-             i++)
+        for (int i = 0; i < chestData.items.Length; i++)
         {
-            ItemData item =
-                chestData.items[i];
-
-            if (item == null)
+            if (chestData.items[i] == null)
                 continue;
 
-            InventoryItem newItem =
-                Instantiate(
-                    itemPrefab,
-                    chestSlots[i].transform);
+            ChestItemData itemData =
+                new ChestItemData();
 
-            newItem.InitialiseItem(item);
+            itemData.itemName =
+                chestData.items[i].itemName;
 
-            if (chestData.amounts.Length > i)
-            {
-                newItem.count =
-                    chestData.amounts[i];
+            itemData.amount =
+                (chestData.amounts.Length > i)
+                    ? chestData.amounts[i]
+                    : 1;
 
-                newItem.RefreshCount();
-            }
-
-            chestSlots[i].currentItem =
-                newItem;
+            runtimeData.items.Add(itemData);
         }
     }
 
-    public void ClearChest()
+    public void LoadChestData(ChestSaveData saveData)
     {
-        foreach (InventorySlot slot in chestSlots)
-        {
-            if (slot.currentItem != null)
-            {
-                Destroy(
-                    slot.currentItem.gameObject);
-
-                slot.currentItem = null;
-            }
-        }
-    }
-
-    public void LoadChestData(
-        ChestSaveData saveData)
-    {
-        ClearChest();
-
-        for (int i = 0;
-             i < saveData.items.Count &&
-             i < chestSlots.Length;
-             i++)
-        {
-            ItemData item =
-                ItemDatabase.Instance
-                    .GetItemByName(
-                        saveData.items[i].itemName);
-
-            if (item == null)
-                continue;
-
-            InventoryItem newItem =
-                Instantiate(
-                    itemPrefab,
-                    chestSlots[i].transform);
-
-            newItem.InitialiseItem(item);
-
-            newItem.count =
-                saveData.items[i].amount;
-
-            newItem.RefreshCount();
-
-            chestSlots[i].currentItem =
-                newItem;
-        }
+        runtimeData = saveData;
     }
 }

@@ -4,7 +4,8 @@ using UnityEngine.SceneManagement;
 
 public class CaveEntrance : MonoBehaviour
 {
-    public string caveSceneName = "Cave";
+    public string caveSceneName =
+        "Cave";
 
     public string destinationSpawnPoint =
         "CaveEntrance";
@@ -18,8 +19,16 @@ public class CaveEntrance : MonoBehaviour
 
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
-            SceneTransitionData.spawnPointID =
-                destinationSpawnPoint;
+            if (SceneTransitionManager.Instance != null)
+            {
+                SceneTransitionManager.Instance
+                        .spawnPointID =
+                    destinationSpawnPoint;
+
+                Debug.Log(
+                    "Setting Spawn Point: " +
+                    destinationSpawnPoint);
+            }
 
             SceneManager.LoadScene(
                 caveSceneName);

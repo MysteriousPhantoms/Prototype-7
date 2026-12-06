@@ -55,6 +55,11 @@ public class CosmicPetalManager : MonoBehaviour
             {
                 glow.BeginGlow();
             }
+
+            if (FlowerCutscene.Instance != null)
+            {
+                FlowerCutscene.Instance.Play();
+            }
         }
     }
 
