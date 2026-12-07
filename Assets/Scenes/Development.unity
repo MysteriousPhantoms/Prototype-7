@@ -123532,7 +123532,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -331, y: -181}
+  m_AnchoredPosition: {x: -316, y: -181}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1472646447
@@ -123557,7 +123557,17 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'WASD - Move
 
-    E - Interact
+    Use mouse to click on items and hold on a item to drag
+
+    E
+    - Interact
+
+    Hold E to destroy objects highlighted
+
+    F5 key to save
+
+    F9
+    key to load save
 
     TAB - Inventory
 
@@ -123588,14 +123598,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 100
-  m_fontSizeBase: 100
+  m_fontSize: 60
+  m_fontSizeBase: 60
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 2
+  m_HorizontalAlignment: 1
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -140836,8 +140846,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 435, y: -500}
-  m_SizeDelta: {x: 150, y: 155}
+  m_AnchoredPosition: {x: 425.19, y: -502.5}
+  m_SizeDelta: {x: 125.376, y: 155}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1497939970
 MonoBehaviour:
