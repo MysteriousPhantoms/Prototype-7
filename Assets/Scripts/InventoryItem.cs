@@ -89,5 +89,13 @@ public class InventoryItem :
         transform.SetParent(parentAfterDrag);
 
         transform.localPosition = Vector3.zero;
+
+        InventorySlot slot =
+            parentAfterDrag.GetComponent<InventorySlot>();
+
+        if (slot != null)
+        {
+            slot.currentItem = this;
+        }
     }
 }

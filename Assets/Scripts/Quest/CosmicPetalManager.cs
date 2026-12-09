@@ -40,6 +40,12 @@ public class CosmicPetalManager : MonoBehaviour
         UpdateText();
 
         ShowUI();
+        
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.Instance.flowerSpawn);
+        }
 
         if (!flowerSpawned &&
             petalsCollected >= petalsRequired)

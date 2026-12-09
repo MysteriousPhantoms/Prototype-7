@@ -109,7 +109,13 @@ public class UpgradeManager : MonoBehaviour
         InventoryManager.Instance.AddItem(
             currentRecipe.resultItem
         );
-
+        
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.Instance.upgradeSuccess);
+        }
+        
         // Clear preview
         if (resultImage != null)
         {

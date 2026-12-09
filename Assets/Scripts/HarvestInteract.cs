@@ -91,7 +91,7 @@ public class HarvestInteract : MonoBehaviour
                 animator.SetTrigger("Break");
             }
         }
-
+        
         if (currentBreakTime >= breakTime)
         {
             destroyed = true;

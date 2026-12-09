@@ -61,7 +61,19 @@ public class BridgeBuilder : MonoBehaviour
 
         int totalResources = 0;
 
+        // Check inventory
         foreach (InventorySlot slot in inventory.inventorySlots)
+        {
+            if (slot.currentItem != null &&
+                slot.currentItem.item == requiredItem)
+            {
+                totalResources +=
+                    slot.currentItem.count;
+            }
+        }
+
+        // Check toolbar
+        foreach (InventorySlot slot in inventory.toolbarSlots)
         {
             if (slot.currentItem != null &&
                 slot.currentItem.item == requiredItem)
@@ -85,6 +97,7 @@ public class BridgeBuilder : MonoBehaviour
         int remainingCost =
             requiredAmount;
 
+        // Remove from inventory first
         foreach (InventorySlot slot in inventory.inventorySlots)
         {
             if (slot.currentItem == null)
@@ -110,12 +123,53 @@ public class BridgeBuilder : MonoBehaviour
             if (stack.count <= 0)
             {
                 slot.currentItem = null;
-
                 Destroy(stack.gameObject);
             }
 
             if (remainingCost <= 0)
                 break;
+        }
+
+        // Remove from toolbar if needed
+        if (remainingCost > 0)
+        {
+            foreach (InventorySlot slot in inventory.toolbarSlots)
+            {
+                if (slot.currentItem == null)
+                    continue;
+
+                if (slot.currentItem.item != requiredItem)
+                    continue;
+
+                InventoryItem stack =
+                    slot.currentItem;
+
+                int removeAmount =
+                    Mathf.Min(
+                        stack.count,
+                        remainingCost);
+
+                stack.count -= removeAmount;
+
+                stack.RefreshCount();
+
+                remainingCost -= removeAmount;
+
+                if (stack.count <= 0)
+                {
+                    slot.currentItem = null;
+                    Destroy(stack.gameObject);
+                }
+
+                if (remainingCost <= 0)
+                    break;
+            }
+        }
+        
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.Instance.bridgeBuild);
         }
 
         if (bridgeToBuild != null)

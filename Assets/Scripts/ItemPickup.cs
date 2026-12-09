@@ -1,52 +1,41 @@
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class ItemPickup : MonoBehaviour
 {
     public ItemData item;
 
-    public float pickupDistance = 1.5f;
-
-    private void Update()
+    private void OnTriggerEnter2D(
+        Collider2D other)
     {
-        if (!Keyboard.current.eKey.wasPressedThisFrame)
+        if (!other.CompareTag("Player"))
             return;
-
-        GameObject player =
-            GameObject.FindGameObjectWithTag(
-                "Player");
-
-        if (player == null)
-            return;
-
-        float distance =
-            Vector2.Distance(
-                transform.position,
-                player.transform.position);
-
-        if (distance > pickupDistance)
-            return;
-
-        InventoryManager inventory =
-            InventoryManager.Instance;
-
-        if (inventory == null)
-        {
-            Debug.LogError(
-                "No InventoryManager found!");
-
-            return;
-        }
 
         if (item == null)
-        {
-            Debug.LogError(
-                "Item not assigned!");
-
             return;
+
+        if (InventoryManager.Instance == null)
+            return;
+
+        InventoryManager.Instance.AddItem(item);
+        
+        if (AudioManager.Instance != null)
+        {
+            if (item.itemName.ToLower().Contains("petal"))
+            {
+                AudioManager.Instance.Play(
+                    AudioManager.Instance.petalPickup);
+            }
+            else
+            {
+                AudioManager.Instance.Play(
+                    AudioManager.Instance.itemPickup);
+            }
         }
 
-        inventory.AddItem(item);
+        if (PickupNotification.Instance != null)
+        {
+            PickupNotification.Instance.Show(item);
+        }
 
         Destroy(gameObject);
     }

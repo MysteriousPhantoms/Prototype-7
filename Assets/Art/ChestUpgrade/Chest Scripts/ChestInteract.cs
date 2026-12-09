@@ -26,71 +26,60 @@ public class ChestInteract : MonoBehaviour
         if (!playerNearby)
             return;
 
+        if (opened)
+            return;
+
         if (Keyboard.current.eKey.wasPressedThisFrame)
         {
-            ToggleChest();
+            OpenChest();
         }
     }
 
-    private void ToggleChest()
+    private void OpenChest()
     {
-        opened = !opened;
-
-        if (opened)
+        opened = true;
+        
+        if (AudioManager.Instance != null)
         {
-            if (ChestUIManager.Instance != null)
-            {
-                ChestUIManager.Instance
-                    .OpenChest(
-                        chestLoader);
-            }
+            AudioManager.Instance.Play(
+                AudioManager.Instance.chestOpen);
         }
-        else
+        
+        if (ChestUIManager.Instance != null)
         {
-            if (ChestUIManager.Instance != null)
-            {
-                ChestUIManager.Instance
-                    .CloseChest();
-            }
+            ChestUIManager.Instance
+                .OpenChest(
+                    chestLoader);
         }
 
         if (chestUI != null)
         {
-            chestUI.SetActive(opened);
+            chestUI.SetActive(true);
         }
 
         if (inventoryUI != null)
         {
-            inventoryUI.SetActive(opened);
+            inventoryUI.SetActive(true);
         }
 
         if (animator != null)
         {
             animator.SetBool(
                 "Open",
-                opened);
+                true);
         }
     }
 
-    private void OnTriggerEnter2D(
-        Collider2D other)
+    private void CloseChest()
     {
-        if (other.CompareTag("Player"))
-        {
-            playerNearby = true;
-        }
-    }
-
-    private void OnTriggerExit2D(
-        Collider2D other)
-    {
-        if (!other.CompareTag("Player"))
-            return;
-
-        playerNearby = false;
-
         opened = false;
-
+        
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.Instance.chestClose);
+        }
+        
         if (ChestUIManager.Instance != null)
         {
             ChestUIManager.Instance
@@ -113,5 +102,25 @@ public class ChestInteract : MonoBehaviour
                 "Open",
                 false);
         }
+    }
+
+    private void OnTriggerEnter2D(
+        Collider2D other)
+    {
+        if (other.CompareTag("Player"))
+        {
+            playerNearby = true;
+        }
+    }
+
+    private void OnTriggerExit2D(
+        Collider2D other)
+    {
+        if (!other.CompareTag("Player"))
+            return;
+
+        playerNearby = false;
+
+        CloseChest();
     }
 }

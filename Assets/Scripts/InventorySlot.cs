@@ -39,7 +39,7 @@ public class InventorySlot : MonoBehaviour, IDropHandler
         InventorySlot oldSlot =
             droppedItem.parentAfterDrag.GetComponent<InventorySlot>();
 
-        // MERGE STACKS
+        // Merge stacks
         if (currentItem != null)
         {
             if (currentItem.item == droppedItem.item &&
@@ -60,13 +60,12 @@ public class InventorySlot : MonoBehaviour, IDropHandler
             return;
         }
 
-        // NORMAL MOVE
+        currentItem = droppedItem;
+
         if (oldSlot != null)
         {
             oldSlot.currentItem = null;
         }
-
-        currentItem = droppedItem;
 
         droppedItem.parentAfterDrag = transform;
     }

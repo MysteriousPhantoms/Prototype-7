@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class ToolManager : MonoBehaviour
 {
@@ -22,7 +23,64 @@ public class ToolManager : MonoBehaviour
         }
     }
 
-    public void SelectTool(ItemData item, InventorySlot slot)
+    private void Update()
+    {
+        CheckHotkeys();
+    }
+
+    private void CheckHotkeys()
+    {
+        if (Keyboard.current.digit1Key.wasPressedThisFrame)
+            SelectToolbarSlot(0);
+
+        if (Keyboard.current.digit2Key.wasPressedThisFrame)
+            SelectToolbarSlot(1);
+
+        if (Keyboard.current.digit3Key.wasPressedThisFrame)
+            SelectToolbarSlot(2);
+
+        if (Keyboard.current.digit4Key.wasPressedThisFrame)
+            SelectToolbarSlot(3);
+
+        if (Keyboard.current.digit5Key.wasPressedThisFrame)
+            SelectToolbarSlot(4);
+
+        if (Keyboard.current.digit6Key.wasPressedThisFrame)
+            SelectToolbarSlot(5);
+    }
+
+    private void SelectToolbarSlot(int index)
+    {
+        InventoryManager inventory =
+            InventoryManager.Instance;
+
+        if (inventory == null)
+            return;
+
+        if (index < 0 ||
+            index >= inventory.toolbarSlots.Length)
+            return;
+
+        InventorySlot slot =
+            inventory.toolbarSlots[index];
+
+        if (slot == null)
+            return;
+
+        if (slot.currentItem == null)
+        {
+            UnequipTool();
+            return;
+        }
+
+        SelectTool(
+            slot.currentItem.item,
+            slot);
+    }
+
+    public void SelectTool(
+        ItemData item,
+        InventorySlot slot)
     {
         if (item == null)
             return;
@@ -30,7 +88,6 @@ public class ToolManager : MonoBehaviour
         if (item.itemType != ItemType.Tool)
             return;
 
-        // Clicking same tool again unequips
         if (currentSelectedSlot == slot)
         {
             currentSelectedSlot.Deselect();
@@ -55,7 +112,14 @@ public class ToolManager : MonoBehaviour
         currentSelectedSlot.Select();
 
         selectedTool = item.toolType;
+
         selectedToolTier = item.toolTier;
+        
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.Play(
+                AudioManager.Instance.toolSelect);
+        }
 
         Debug.Log(
             "Selected Tool: " +
@@ -74,6 +138,7 @@ public class ToolManager : MonoBehaviour
         }
 
         selectedTool = ToolType.None;
+
         selectedToolTier = ToolTier.None;
 
         Debug.Log("Tool Unequipped");
